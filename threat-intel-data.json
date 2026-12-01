@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-30 20:45",
- "today": "2026-11-30",
+ "generated": "2026-12-01 20:45",
+ "today": "2026-12-01",
  "vault": "CyberSec Vault",
  "snapshot": {
   "apt_groups": 21,
@@ -12,36 +12,35 @@
   "commands": 14,
   "guides": 380,
   "intel_items": 2743,
-  "kev": 220
+  "kev": 221
  },
  "windows": {
   "week": {
-   "total": 116,
+   "total": 102,
    "by_cat": {
-    "cve": 27,
-    "breach": 48,
-    "malware": 15,
-    "tool": 1,
-    "ai-bugbounty": 5,
-    "misc": 14,
-    "supplychain": 2,
-    "other": 4
+    "cve": 24,
+    "breach": 45,
+    "malware": 13,
+    "ai-bugbounty": 4,
+    "misc": 12,
+    "other": 3,
+    "supplychain": 1
    },
    "by_src": {}
   },
   "month": {
-   "total": 444,
+   "total": 425,
    "by_cat": {
-    "other": 22,
-    "misc": 23,
-    "supplychain": 12,
-    "breach": 144,
-    "ai-bugbounty": 37,
-    "malware": 65,
-    "cve": 125,
-    "tool": 6,
+    "cve": 123,
+    "breach": 138,
+    "ai-bugbounty": 35,
+    "misc": 21,
+    "malware": 61,
+    "supplychain": 11,
+    "other": 21,
     "command": 1,
-    "technique": 9
+    "technique": 9,
+    "tool": 5
    },
    "by_src": {}
   },
@@ -1754,7 +1753,7 @@
  "apt_activity_windows": {
   "week": {},
   "month": {
-   "Lazarus Group": 6
+   "Lazarus Group": 3
   },
   "year": {
    "Sandworm": 8,
@@ -7677,7 +7676,7 @@
    "body": "# CVE-2026-61500\n\n> \u26a0\ufe0f **Auto-generated stub** \u2014 description below is from analyst knowledge and/or this vault's own context. **Verify against the authoritative sources linked at the bottom** before operational use.\n\n**Severity (assessed):** Unrated  \n**Year:** 2026\n\n## Summary\nGT13 (GreyNoise designation, unattributed).** **TTPs:** exploits Check Point SmartConsole (CVE-2026-16232) and Rejetto HFS (CVE-2026-61500), and also tries older NetScaler, Ivanti, NetLogon and Exchange CVEs. It plants SSH keys in root `authorized_keys` and tunnels with Chisel. It copies firewall databases and internal CAs, mints certificates (`pivot.p12`) and unloads policies. Persistence may be via `/etc/ld.so.preload` (`/usr/lib/.libproc.so`). It egresses through ExpressVPN (AS206092) and compromised Check Point devices. **IOCs:** `newpayapp.com` and its subdomains (`data-zt`, `api-zt`, `2ev5`), and the user-agent `Mozilla/5.0 ... research`. **Sectors:** energy, engineering, financial services, government, manufacturing, mining and transport, across 17 countries including Australia.\n\n## Where it appears in this vault\n- `Reports/Australia/AU-Roundup-2026-11-27.md` \u2014 GT13 (GreyNoise designation, unattributed).** **TTPs:** exploits Check Point SmartConsole (CVE-2026-16232) and Rejetto HFS (CVE-2026-61500), and also tries older NetScaler, Ivanti, NetLogon and Exchange CVEs. It plants SSH keys in root `authorized_keys` and tunnels with Chisel. It copies firewall databases and internal CAs, mints certificates (`pivot.p12`) and unloads policies. Persistence may be via `/etc/ld.so.preload` (`/usr/lib/.libproc.so`). It egresses through ExpressVPN (AS206092) and compromised Check Point devices. **IOCs:** `newpayapp.com` and its subdomains (`data-zt`, `api-zt`, `2ev5`), and the user-agent `Mozilla/5.0 ... research`. **Sectors:** energy, engineering, financial services, government, manufacturing, mining and transport, across 17 countries including Australia.\n\n## References (verify here)\n- NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-61500\n- CVE.org: https://www.cve.org/CVERecord?id=CVE-2026-61500\n- MITRE: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-61500\n\n## Tags\n#cve #2026 #unrated #auto-stub",
    "sev": "",
    "year": "2026",
-   "kev": false,
+   "kev": true,
    "apts": []
   },
   "CVE-2026-62263": {
@@ -8518,6 +8517,7 @@
   "CVE-2026-59822",
   "CVE-2026-60004",
   "CVE-2026-60137",
+  "CVE-2026-61500",
   "CVE-2026-63030",
   "CVE-2026-63077",
   "CVE-2026-64849",
@@ -9646,6 +9646,13 @@
   },
   {
    "date": "2026-11-30",
+   "intel_items": 2743,
+   "cves": 979,
+   "breaches": 272,
+   "malware": 231
+  },
+  {
+   "date": "2026-12-01",
    "intel_items": 2743,
    "cves": 979,
    "breaches": 272,
