@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-01 20:45",
- "today": "2026-12-01",
+ "generated": "2026-12-02 20:45",
+ "today": "2026-12-02",
  "vault": "CyberSec Vault",
  "snapshot": {
   "apt_groups": 21,
@@ -16,27 +16,27 @@
  },
  "windows": {
   "week": {
-   "total": 102,
+   "total": 79,
    "by_cat": {
-    "cve": 24,
-    "breach": 45,
-    "malware": 13,
-    "ai-bugbounty": 4,
-    "misc": 12,
-    "other": 3,
-    "supplychain": 1
+    "cve": 19,
+    "breach": 35,
+    "malware": 9,
+    "supplychain": 1,
+    "ai-bugbounty": 3,
+    "misc": 10,
+    "other": 2
    },
    "by_src": {}
   },
   "month": {
-   "total": 425,
+   "total": 405,
    "by_cat": {
-    "cve": 123,
-    "breach": 138,
-    "ai-bugbounty": 35,
-    "misc": 21,
-    "malware": 61,
-    "supplychain": 11,
+    "cve": 119,
+    "malware": 60,
+    "ai-bugbounty": 34,
+    "supplychain": 10,
+    "breach": 126,
+    "misc": 20,
     "other": 21,
     "command": 1,
     "technique": 9,
@@ -1753,7 +1753,7 @@
  "apt_activity_windows": {
   "week": {},
   "month": {
-   "Lazarus Group": 3
+   "Lazarus Group": 1
   },
   "year": {
    "Sandworm": 8,
@@ -9653,6 +9653,13 @@
   },
   {
    "date": "2026-12-01",
+   "intel_items": 2743,
+   "cves": 979,
+   "breaches": 272,
+   "malware": 231
+  },
+  {
+   "date": "2026-12-02",
    "intel_items": 2743,
    "cves": 979,
    "breaches": 272,
