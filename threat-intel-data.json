@@ -1,77 +1,78 @@
 {
- "generated": "2026-12-02 20:45",
- "today": "2026-12-02",
+ "generated": "2026-12-03 20:45",
+ "today": "2026-12-03",
  "vault": "CyberSec Vault",
  "snapshot": {
   "apt_groups": 21,
-  "cves": 979,
-  "breaches": 272,
-  "malware": 231,
+  "cves": 1003,
+  "breaches": 278,
+  "malware": 234,
   "supplychain": 92,
   "tools": 104,
   "commands": 14,
-  "guides": 380,
-  "intel_items": 2743,
+  "guides": 383,
+  "intel_items": 2812,
   "kev": 221
  },
  "windows": {
   "week": {
-   "total": 79,
+   "total": 148,
    "by_cat": {
-    "cve": 19,
-    "breach": 35,
-    "malware": 9,
+    "cve": 41,
+    "breach": 46,
+    "malware": 16,
     "supplychain": 1,
     "ai-bugbounty": 3,
-    "misc": 10,
-    "other": 2
+    "misc": 19,
+    "other": 20,
+    "technique": 2
    },
    "by_src": {}
   },
   "month": {
-   "total": 405,
+   "total": 474,
    "by_cat": {
-    "cve": 119,
-    "malware": 60,
+    "cve": 141,
+    "malware": 67,
     "ai-bugbounty": 34,
     "supplychain": 10,
-    "breach": 126,
-    "misc": 20,
-    "other": 21,
+    "breach": 137,
+    "misc": 29,
+    "other": 39,
     "command": 1,
-    "technique": 9,
+    "technique": 11,
     "tool": 5
    },
    "by_src": {}
   },
   "year": {
-   "total": 2739,
+   "total": 2808,
    "by_cat": {
     "ai-bugbounty": 210,
-    "malware": 352,
-    "other": 134,
+    "malware": 359,
+    "other": 152,
     "tool": 74,
-    "misc": 386,
+    "misc": 395,
     "command": 7,
-    "technique": 169,
-    "breach": 451,
+    "technique": 171,
+    "breach": 462,
     "supplychain": 133,
-    "cve": 823
+    "cve": 845
    },
    "by_src": {}
   },
   "all": {
-   "total": 2743,
+   "total": 2812,
    "by_cat": {
     "ai-bugbounty": 211,
-    "malware": 352,
-    "other": 134,
+    "malware": 359,
+    "other": 152,
     "tool": 74,
-    "misc": 386,
+    "misc": 395,
     "command": 7,
-    "technique": 171,
-    "cve": 824,
-    "breach": 451,
+    "technique": 173,
+    "cve": 846,
+    "breach": 462,
     "supplychain": 133
    },
    "by_src": {}
@@ -1861,9 +1862,9 @@
   ]
  },
  "cve_sev": {
-  "Critical": 351,
-  "High": 248,
-  "Low": 40,
+  "Critical": 357,
+  "High": 249,
+  "Low": 41,
   "Medium": 27
  },
  "cve_year": {
@@ -1880,7 +1881,7 @@
   "2023": 22,
   "2024": 20,
   "2025": 44,
-  "2026": 827
+  "2026": 851
  },
  "cve_month": {
   "2025-10": 1,
@@ -1891,7 +1892,8 @@
   "2026-08": 84,
   "2026-09": 160,
   "2026-10": 285,
-  "2026-11": 123
+  "2026-11": 123,
+  "2026-12": 22
  },
  "top_cve": [
   {
@@ -3530,6 +3532,14 @@
    "kev": true,
    "apts": []
   },
+  "CVE-2026-124827": {
+   "file": "Threat_Intel/CVEs/2026/Critical/CVE-2026-124827-Django4Shell-GeoDjango-Form-Validation-RCE-2026-12.md",
+   "body": "# CVE-2026-124827 \"Django4Shell\": RCE via GeoDjango Form Validation\n\n> Source: [The Hacker News](https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html) \u2014 Wed, 02 Dec 2026 19:00:23 +0530\n> Source: [Canadian Centre for Cyber Security](https://cyber.gc.ca/en/alerts-advisories/django-security-advisory-av26-1219) \u2014 2026-12-02T15:36:41Z (AV26-1219)\n\n**Type:** CVE | **Product:** Django before 5.2.20, before 6.0.11, before 6.1.4 | **Severity:** Critical (CVSS 9.0)\n\n## Summary\n- Django released 6.1.4, 6.0.11 and 5.2.20 to fix seven vulnerabilities.\n- The critical one, CVE-2026-124827, allows remote code execution through GeoDjango form validation. It is described as an incomplete fix of an earlier issue.\n- Named Django4shell by Mohamed K. Fathy of Robusta Technology Group.\n- Exploitation status not in the excerpt. Snyk also published on it on 2026-12-02 (outside this sweep window).\n\n## Exposure check\n- Only apps that use `django.contrib.gis` forms and fields are in the affected path, going by the headline. Confirm against the Django advisory.\n- `pip show django` or check lockfiles for versions below the fixed releases.\n\n## Bug bounty angle\n- Look for GeoDjango on targets with map or location features (geometry fields, WKT or GeoJSON input in forms). Test only within program rules for known CVEs.\n\n## Tags\n#cve #django #geodjango #rce #python #critical #CVE-2026-124827",
+   "sev": "Critical",
+   "year": "2026",
+   "kev": false,
+   "apts": []
+  },
   "CVE-2026-126147": {
    "file": "Threat_Intel/CVEs/2026/Critical/CVE-2026-126147-Fortinet-FortiMail-API-Path-Traversal-Unauth-RCE-2026-11.md",
    "body": "# CVE-2026-126147: Fortinet FortiMail API Path Traversal, Possible Unauthenticated Code Execution\n\n> Source: X @DailyDarkWeb [2120813401932968440](https://x.com/DailyDarkWeb/status/2120813401932968440) \u2014 2026-11-12 09:38 UTC (vendor advisory FG-IR-26-199)\n\n**CVE:** CVE-2026-126147 | **CVSS:** 9.8 | **Product:** Fortinet FortiMail | **Patched:** 2026-11-10 | **Exploited:** not known\n\n## Summary\n- API path traversal that may let an unauthenticated attacker run code.\n- Fixed in FortiMail **8.0.2, 7.6.7, 7.4.9** and later. The 7.2 branch must migrate to a fixed release. FortiMail Cloud is already fixed.\n- Separate from the earlier FortiMail path traversal zero-day: [[CVE-2026-104286-Fortinet-FortiMail-Path-Traversal-Zero-Day-2026]].\n\n## Action\n- Upgrade; restrict the FortiMail admin/API interface to management networks.\n- Review web/API logs for traversal sequences against API endpoints.\n\n## Tags\n#cve #fortinet #fortimail #path-traversal #rce #email-security",
@@ -3565,6 +3575,14 @@
   "CVE-2026-126261": {
    "file": "Threat_Intel/CVEs/2026/Critical/CVE-2026-126261.md",
    "body": "# CVE-2026-126261\n\n> \u26a0\ufe0f **Auto-generated stub** \u2014 description below is from analyst knowledge and/or this vault's own context. **Verify against the authoritative sources linked at the bottom** before operational use.\n\n**Severity (assessed):** Critical  \n**Year:** 2026\n\n## Summary\nAffected:** FortiOS, FortiManager, FortiAnalyzer and FortiMail. Fortinet PSIRT published 89 advisories (19 critical) on 10 Nov. Critical CVEs: CVE-2026-126170, CVE-2026-126261, CVE-2026-126253 (FortiOS OSPF auth bypass), CVE-2026-126147 and CVE-2026-126229. All are marked not known-exploited at publication.\n\n## Where it appears in this vault\n- `Reports/Australia/AU-Roundup-2026-11-13.md` \u2014 Affected:** FortiOS, FortiManager, FortiAnalyzer and FortiMail. Fortinet PSIRT published 89 advisories (19 critical) on 10 Nov. Critical CVEs: CVE-2026-126170, CVE-2026-126261, CVE-2026-126253 (FortiOS OSPF auth bypass), CVE-2026-126147 and CVE-2026-126229. All are marked not known-exploited at publication.\n\n## References (verify here)\n- NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-126261\n- CVE.org: https://www.cve.org/CVERecord?id=CVE-2026-126261\n- MITRE: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-126261\n\n## Tags\n#cve #2026 #critical #auto-stub",
+   "sev": "Critical",
+   "year": "2026",
+   "kev": false,
+   "apts": []
+  },
+  "CVE-2026-128050": {
+   "file": "Threat_Intel/CVEs/2026/Critical/CVE-2026-128050-Mirth-Connect-BridgeLink-Open-Integration-Engine-Default-Credentials-2026-12.md",
+   "body": "# CVE-2026-128050: Default Credentials in Mirth Connect, BridgeLink and Open Integration Engine\n\n> Source: [HIPAA Journal](https://www.hipaajournal.com/critical-vulnerability-mirth-connect-bridgelink-open-integration-engine/) \u2014 Wed, 02 Dec 2026 11:00:44 +0000\n\n**Type:** CVE | **Products:** NextGen Healthcare Mirth Connect, Innovar Healthcare BridgeLink, Open Integration Engine (OIE) | **Severity:** Critical (CVSS v3.1 9.8 / v4.0 9.3)\n\n| CVE | Issue | Affected | Score |\n|---|---|---|---|\n| CVE-2026-128050 | Default credentials. Exploitable when defaults remain and the API port is exposed. | All three products | 9.8 (v3.1) / 9.3 (v4.0) |\n| CVE-2026-128061 | Insufficiently protected keystore credentials | Mirth Connect 4.7.1 and earlier when run from the official Docker image; BridgeLink before 26.3.1 | 6.4 (v3.1) / 7.1 (v4.0) |\n| CVE-2026-128062 | Weak default password requirements | All three products | not given |\n\n## Fixed versions\n- Mirth Connect 4.7.0 per the article's table (the article text says 4.7.2; the two disagree, check the vendor advisory).\n- BridgeLink 26.3.1. OIE 4.6.1.\n\n## Notes\n- Reported to CISA by Jeroen van der Ham-de Vos and Gus Verbeek. The article notes errors in the CISA advisory.\n- Exploitation status not stated.\n- Mirth Connect sits on HL7 and FHIR interfaces in hospitals, so admin access means access to patient data flows.\n\n## Check\n- Is the Mirth administrator API port (8443 by default) reachable from outside the integration network, and has the default admin account password been changed.\n\n## Tags\n#cve #mirth-connect #bridgelink #oie #healthcare #default-credentials #critical #CVE-2026-128050 #CVE-2026-128061 #CVE-2026-128062",
    "sev": "Critical",
    "year": "2026",
    "kev": false,
@@ -3616,6 +3634,38 @@
    "sev": "Critical",
    "year": "2026",
    "kev": true,
+   "apts": []
+  },
+  "CVE-2026-136858": {
+   "file": "Threat_Intel/CVEs/2026/Critical/CVE-2026-136858-JetBrains-TeamCity-Unauthenticated-Build-Agent-Hijack-2026-12.md",
+   "body": "# CVE-2026-136858: JetBrains TeamCity On-Premises, Unauthenticated Build Agent Takeover\n\n> Source: [The Hacker News](https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html) \u2014 Thu, 03 Dec 2026 12:14:42 +0530\n> Source: [X @TheHackersNews](https://x.com/TheHackersNews/status/2128380126123762067) \u2014 2026-12-03T06:45Z\n\n**Type:** CVE | **Product:** JetBrains TeamCity (on-premises) | **Severity:** Critical (CVSS 9.1)\n\n## Summary\n- JetBrains disclosed on 2026-12-02 a flaw that lets an unauthenticated attacker bypass authentication and take over authorized build agents.\n- Impact per THN on X: steal build secrets and tamper with software artifacts.\n- All unpatched on-premises versions are affected (THN on X). Fixed version numbers are not in the excerpt.\n- No exploitation status given (\"if exploited\").\n\n## Why it matters\n- Build agents hold signing keys, cloud credentials and repo tokens. Agent takeover is a supply-chain entry point.\n- TeamCity has an exploitation history: [[CVE-2026-63077-JetBrains-TeamCity-Auth-Bypass-Agent-Protocol-RCE-Ransomware-KEV-2026]], [[JetBrains-Cadence-TeamCity-Breach-AWS-Credential-Theft-2026]].\n\n## Mitigation\n- Patch to the fixed release from the JetBrains advisory. Do not expose TeamCity servers or agent ports to the internet. Rotate secrets reachable from agents if exposure is suspected.\n\n## Tags\n#cve #jetbrains #teamcity #auth-bypass #ci-cd #supply-chain #critical #CVE-2026-136858",
+   "sev": "Critical",
+   "year": "2026",
+   "kev": false,
+   "apts": []
+  },
+  "CVE-2026-137285": {
+   "file": "Threat_Intel/CVEs/2026/Critical/CVE-2026-137285-CVE-2026-137286-HPE-Networking-Central-On-Premises-Hardcoded-Credentials-CVSS-10-2026-12.md",
+   "body": "# CVE-2026-137285 / CVE-2026-137286: HPE Networking Central On-Premises, Hard-Coded Credentials (CVSS 10.0)\n\n> Source: [The Hacker News](https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html) \u2014 Wed, 02 Dec 2026 20:27:04 +0530\n> Source: [Canadian Centre for Cyber Security](https://cyber.gc.ca/en/alerts-advisories/hpe-security-advisory-av26-1220) \u2014 2026-12-02T16:28:51Z (AV26-1220)\n> Source: [X @IntCyberDigest](https://x.com/IntCyberDigest/status/2128357057745101046) \u2014 2026-12-03T05:14Z (thread part 2: 2128357058218971359)\n\n**Type:** CVE | **Product:** HPE Networking Central On-Premises (COP) 2.5.8.12 and earlier | **Severity:** Critical (CVSS 10.0, both)\n\n## Summary\n- Two maximum-severity flaws let a remote attacker with no account log in over SSH and take admin control of the appliance (IntCyberDigest). THN describes CVE-2026-137285 as hard-coded credentials.\n- CVE-2026-137285 and CVE-2026-137286 were fixed in a batch of 21 vulnerabilities. HPE bulletin: HPESBNW05189 rev.1.\n- Affected: COP 2.5.8.12 and earlier (CCCS).\n- HPE knows of no public exploit (IntCyberDigest).\n- COP manages air-gapped and regulated networks, so the appliance is a high-value target.\n\n## Mitigation\n- Apply the HPE update. Keep management interfaces on a dedicated, isolated network segment (HPE guidance). Restrict SSH to the appliance.\n\n## Related\n- [[HPE-Aruba-AOS-8-AOS-10-72-Flaws-Eight-CVSS10-AuthBypass-RCE-AV26-1079-2026-10]]\n- [[Vendor-Advisory-Roundup-CCCS-AV26-1214-1223-2026-12-02]]\n\n## Tags\n#cve #hpe #aruba #central-on-premises #hardcoded-credentials #ssh #critical #CVE-2026-137285 #CVE-2026-137286",
+   "sev": "Critical",
+   "year": "2026",
+   "kev": false,
+   "apts": []
+  },
+  "CVE-2026-137286": {
+   "file": "Threat_Intel/CVEs/2026/Critical/CVE-2026-137285-CVE-2026-137286-HPE-Networking-Central-On-Premises-Hardcoded-Credentials-CVSS-10-2026-12.md",
+   "body": "# CVE-2026-137285 / CVE-2026-137286: HPE Networking Central On-Premises, Hard-Coded Credentials (CVSS 10.0)\n\n> Source: [The Hacker News](https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html) \u2014 Wed, 02 Dec 2026 20:27:04 +0530\n> Source: [Canadian Centre for Cyber Security](https://cyber.gc.ca/en/alerts-advisories/hpe-security-advisory-av26-1220) \u2014 2026-12-02T16:28:51Z (AV26-1220)\n> Source: [X @IntCyberDigest](https://x.com/IntCyberDigest/status/2128357057745101046) \u2014 2026-12-03T05:14Z (thread part 2: 2128357058218971359)\n\n**Type:** CVE | **Product:** HPE Networking Central On-Premises (COP) 2.5.8.12 and earlier | **Severity:** Critical (CVSS 10.0, both)\n\n## Summary\n- Two maximum-severity flaws let a remote attacker with no account log in over SSH and take admin control of the appliance (IntCyberDigest). THN describes CVE-2026-137285 as hard-coded credentials.\n- CVE-2026-137285 and CVE-2026-137286 were fixed in a batch of 21 vulnerabilities. HPE bulletin: HPESBNW05189 rev.1.\n- Affected: COP 2.5.8.12 and earlier (CCCS).\n- HPE knows of no public exploit (IntCyberDigest).\n- COP manages air-gapped and regulated networks, so the appliance is a high-value target.\n\n## Mitigation\n- Apply the HPE update. Keep management interfaces on a dedicated, isolated network segment (HPE guidance). Restrict SSH to the appliance.\n\n## Related\n- [[HPE-Aruba-AOS-8-AOS-10-72-Flaws-Eight-CVSS10-AuthBypass-RCE-AV26-1079-2026-10]]\n- [[Vendor-Advisory-Roundup-CCCS-AV26-1214-1223-2026-12-02]]\n\n## Tags\n#cve #hpe #aruba #central-on-premises #hardcoded-credentials #ssh #critical #CVE-2026-137285 #CVE-2026-137286",
+   "sev": "Critical",
+   "year": "2026",
+   "kev": false,
+   "apts": []
+  },
+  "CVE-2026-137330": {
+   "file": "Threat_Intel/CVEs/2026/Critical/CVE-2026-137330-vBulletin2Shell-Unauthenticated-RCE-Public-PoC-2026-12.md",
+   "body": "# CVE-2026-137330 \"vBulletin2Shell\": Unauthenticated RCE in vBulletin, Public PoC\n\n> Source: [The Hacker News](https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html) \u2014 Thu, 03 Dec 2026 15:03:45 +0530\n\n**Type:** CVE, public exploit | **Product:** vBulletin (self-hosted) | **Severity:** Critical (per THN; CVSS not in the excerpt)\n\n## Summary\n- A public proof-of-concept exists for a critical flaw that lets anyone without an account run operating system commands on a self-hosted vBulletin server.\n- Tracked as CVE-2026-137330, named vBulletin2Shell. Fixed in an update released 2026-11-19.\n- Researcher Duarte Santos published the full analysis on Tuesday 2026-12-01.\n- Exploitation status: the excerpt is cut off at \"No confirmed attacks using the flaw have\". Read the article to confirm.\n\n## Mitigation\n- Apply the 2026-11-19 vBulletin update. Affected and fixed version numbers are not in the feed excerpt.\n\n## Bug bounty angle\n- Forums on vBulletin are common on in-scope subdomains (community., forum., support.). Fingerprint the version and report only where the program allows known-CVE findings.\n- Earlier vBulletin unauthenticated RCE technique for comparison: [[vBulletin-Unauth-RCE-pagenav-Digits-XOR-System-Reconstruction-2026]] (a different, earlier issue).\n\n## Tags\n#cve #vbulletin #rce #unauthenticated #poc #critical #CVE-2026-137330",
+   "sev": "Critical",
+   "year": "2026",
+   "kev": false,
    "apts": []
   },
   "CVE-2026-13766": {
@@ -5828,6 +5878,22 @@
    "kev": false,
    "apts": []
   },
+  "CVE-2026-58072": {
+   "file": "Threat_Intel/CVEs/2026/High/CVE-2026-58072-CVE-2026-58073-Veeam-ONE-Service-Provider-Console-Exploited-In-The-Wild-AV26-777-2026-12.md",
+   "body": "# CVE-2026-58072 / CVE-2026-58073: Veeam ONE and Service Provider Console, Reported Exploited in the Wild\n\n> Source: [Canadian Centre for Cyber Security](https://cyber.gc.ca/en/alerts-advisories/veeam-security-advisory-av26-777) \u2014 2026-12-02T18:28:52Z (AV26-777 Update 1; original advisory 2026-08-04)\n\n**Type:** CVE, exploited in the wild (per open-source reporting cited by CCCS) | **Severity:** High (CVSS not in the advisory entry; set High because of exploitation)\n\n## Summary\n- CCCS updated its August Veeam advisory: open-source reporting indicates CVE-2026-58072 and CVE-2026-58073 are being exploited in the wild.\n- Affected: Veeam ONE 13.1.0.7034 and earlier, Veeam Service Provider Console before 9.3.0.35057.\n- The entry does not describe the flaw types or who is exploiting them.\n\n## Action\n- Patch Veeam ONE and Service Provider Console to fixed builds. These were patchable since August, so check for compromise on any instance that stayed unpatched and reachable.\n\n## Related\n- [[CVE-2026-64633-Veeam-ONE-Unauth-RCE]]\n- [[CVE-2026-32996-Veeam-Exploited-Not-KEV-Listed-2026]]\n\n## Tags\n#cve #veeam #veeam-one #exploited #backup #high #CVE-2026-58072 #CVE-2026-58073",
+   "sev": "High",
+   "year": "2026",
+   "kev": false,
+   "apts": []
+  },
+  "CVE-2026-58073": {
+   "file": "Threat_Intel/CVEs/2026/High/CVE-2026-58072-CVE-2026-58073-Veeam-ONE-Service-Provider-Console-Exploited-In-The-Wild-AV26-777-2026-12.md",
+   "body": "# CVE-2026-58072 / CVE-2026-58073: Veeam ONE and Service Provider Console, Reported Exploited in the Wild\n\n> Source: [Canadian Centre for Cyber Security](https://cyber.gc.ca/en/alerts-advisories/veeam-security-advisory-av26-777) \u2014 2026-12-02T18:28:52Z (AV26-777 Update 1; original advisory 2026-08-04)\n\n**Type:** CVE, exploited in the wild (per open-source reporting cited by CCCS) | **Severity:** High (CVSS not in the advisory entry; set High because of exploitation)\n\n## Summary\n- CCCS updated its August Veeam advisory: open-source reporting indicates CVE-2026-58072 and CVE-2026-58073 are being exploited in the wild.\n- Affected: Veeam ONE 13.1.0.7034 and earlier, Veeam Service Provider Console before 9.3.0.35057.\n- The entry does not describe the flaw types or who is exploiting them.\n\n## Action\n- Patch Veeam ONE and Service Provider Console to fixed builds. These were patchable since August, so check for compromise on any instance that stayed unpatched and reachable.\n\n## Related\n- [[CVE-2026-64633-Veeam-ONE-Unauth-RCE]]\n- [[CVE-2026-32996-Veeam-Exploited-Not-KEV-Listed-2026]]\n\n## Tags\n#cve #veeam #veeam-one #exploited #backup #high #CVE-2026-58072 #CVE-2026-58073",
+   "sev": "High",
+   "year": "2026",
+   "kev": false,
+   "apts": []
+  },
   "CVE-2026-58704": {
    "file": "Threat_Intel/CVEs/2026/High/CVE-2026-58704.md",
    "body": "# CVE-2026-58704\n\n\u2705 **Verification:** Verified \u2014 4 independent sources\n\n> \u26a0\ufe0f **Auto-generated stub** \u2014 description below is from analyst knowledge and/or this vault's own context. **Verify against the authoritative sources linked at the bottom** before operational use.\n\n**Severity (assessed):** High  \n**Year:** 2026\n\n## Summary\n`September-2026-Mobile-And-Windows-OOB-Pixel-ZeroDay-Windows-RDS-Emergency-Update.md` \u2014 CVE-2026-58704 identified + KEV 09-16 + KB5124008 domain-trust regression\n\n## Where it appears in this vault\n- `X_Intel/x-intel-2026-09-17.md` \u2014 `September-2026-Mobile-And-Windows-OOB-Pixel-ZeroDay-Windows-RDS-Emergency-Update.md` \u2014 CVE-2026-58704 identified + KEV 09-16 + KB5124008 domain-trust regression\n- `X_Intel/x-intel-tracker.md` \u2014 Pixel zero-day now has a CVE: CVE-2026-58704** (logic error \u2192 permission bypass in the Pixel Cellular Modem; **KEV 2026-09-16** per CCCS AV26-920 Update 1). Malwarebytes adds the precondition \u2014 **adjacent-network access plus basic device privileges**, so it is a chain component, not standalone RTO. Plus a **fourth September regression: KB5124008 breaks domain trust**, preventing logins with valid domain credentials; Microsoft has since published a workaround | -> Threat_Intel/CVEs/2026/High/September-2026-Mobile-And-Windows-OOB-Pixel-ZeroDay-Windows-RDS-Emergency-Update.md (appended)\n- `X_Intel/x-intel-tracker.md` \u2014 CVE-2026-58704 (Pixel Cellular Modem) added 2026-09-16** \u2014 confirmed via **CCCS AV26-920 Update 1**, which states it verbatim.\n- `X_Intel/x-intel-tracker.md` \u2014 AV26-931 **ISC BIND 9** (\u22649.18.50/9.18.50-S1/9.20.27/9.20.27-S1/9.21.25) \u00b7 AV26-930 **Apple** (iOS/iPadOS <27 and <26.7; macOS Golden Gate <27, Tahoe <26.7, Sequoia <15.8; tvOS/watchOS/visionOS/Safari/Xcode <27) \u00b7 AV26-929 **Oracle September 2026 CSPU** (~50 product lines) \u00b7 AV26-928 **HPE** (Networking EdgeConnect SD-WAN Gateways and Orchestrator, HPESBNW05135) \u00b7 AV26-927 **[Control Systems] Phoenix Contact** (IOL MA8 EIP/PN DI8, 9 \u00d7 Pepperl+Fuchs ICE2/ICE3, 4 \u00d7 Carlo Gavazzi \u2014 firmware <1.7.4; CERT@VDE VDE-2026-014/027/028) \u00b7 AV26-926 **Google Chrome** (<153.0.8010.48) \u00b7 **AV26-920 Update 1 \u2014 Android September rollup, records CISA adding CVE-2026-58704 to KEV on 2026-09-16**.\n- `X_Intel/x-intel-tracker.md` \u2014 Step 9 dashboard refresh did not run** (sandbox shell unavailable \u2014 Windows Plan9 mount failure, **sixth consecutive sweep**; the tool now reports the workspace as wedged and instructs no further retries). **No CVE-coverage line this run.** Vault note files are current; generated dashboards and auto-created CVE stubs remain stale. `make_cve_notes.py` is **not** part of the Windows sync script, so the following newly-referenced CVEs still lack auto-generated stubs: **CVE-2026-76460, CVE-2026-76423, CVE-2026-20176, CVE-2026-20211, CVE-2026-20307, CVE-2026-20284, CVE-2026-78159, CVE-2026-78006, CVE-2026-89026, CVE-2026-77692, CVE-2026-76163, CVE-2026-19667, CVE-2026-19666, CVE-2026-80274, CVE-2026-19662, CVE-2026-19668, CVE-2026-75029, CVE-2026-81563, CVE-2026-81736, CVE-2026-77119, CVE-2026-19941, CVE-2026-78301, CVE-2026-19033, CVE-2026-58704, CVE-2026-34182, CVE-2026-0628, CVE-2026-55945** (this run), plus **CVE-2026-5430, CVE-2026-87886, CVE-2026-91752, CVE-2026-13293, CVE-2026-19290, CVE-2026-56711, CVE-2026-73324, CVE-2026-85706, CVE-2026-0310** carried over. **Running `make_cve_notes.py` manually from Windows would clear the whole backlog \u2014 it is now 36 CVEs deep.**\n\n## References (verify here)\n- NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-58704\n- CVE.org: https://www.cve.org/CVERecord?id=CVE-2026-58704\n- MITRE: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-58704\n\n## Tags\n#cve #2026 #high #auto-stub #verified",
@@ -6178,6 +6244,14 @@
   "CVE-2026-13293": {
    "file": "Threat_Intel/CVEs/2026/Low/CVE-2026-13293.md",
    "body": "# CVE-2026-13293\n\n\u2705 **Verification:** Verified \u2014 3 independent sources\n\n> \u26a0\ufe0f **Auto-generated stub** \u2014 description below is from analyst knowledge and/or this vault's own context. **Verify against the authoritative sources linked at the bottom** before operational use.\n\n**Severity (assessed):** Low  \n**Year:** 2026\n\n## Summary\n10. **Run `Dashboards/make_cve_notes.py` manually from Windows** \u2014 nine CVEs now lack auto-generated stubs across five sweeps: CVE-2026-5430, CVE-2026-87886, CVE-2026-91752, CVE-2026-13293, CVE-2026-19290, CVE-2026-56711, CVE-2026-73324, CVE-2026-85706, CVE-2026-0310.\n\n## Where it appears in this vault\n- `X_Intel/x-intel-2026-09-16.md` \u2014 10. **Run `Dashboards/make_cve_notes.py` manually from Windows** \u2014 nine CVEs now lack auto-generated stubs across five sweeps: CVE-2026-5430, CVE-2026-87886, CVE-2026-91752, CVE-2026-13293, CVE-2026-19290, CVE-2026-56711, CVE-2026-73324, CVE-2026-85706, CVE-2026-0310.\n- `X_Intel/x-intel-tracker.md` \u2014 AV26-925 Docker (Sandboxes <0.43.0) \u00b7 AV26-924 Mozilla (Firefox <156; ESR <115.41/140.16/153.3) \u00b7 AV26-923 GNU libextractor <1.15 (**CVE-2026-91752**, OLE2 stack overflow) \u00b7 AV26-922 IBM (Langflow OSS scanner-blocklist bypass; MQ **CVE-2026-13293** Java messaging RCE; Sterling File Gateway **CVE-2026-19290** improper access control) \u00b7 AV26-921 Cisco (**CVE-2026-76461**, KEV) \u00b7 AV26-920 Android Sept rollup \u00b7 AV26-919 Samsung SMR-SEP-2026 \u00b7 AV26-918 MongoDB (<7.0.43/8.0.32/8.3.11/9.0.1, SERVER-134063).\n- `X_Intel/x-intel-tracker.md` \u2014 Step 9 dashboard refresh did not run** (sandbox shell unavailable \u2014 Windows Plan9 mount failure, **fifth consecutive sweep**). **No CVE-coverage line this run.** Vault note files are current; generated dashboards and auto-created CVE stubs remain stale. `make_cve_notes.py` is **not** part of the Windows sync script, so the following newly-referenced CVEs still lack auto-generated stubs: **CVE-2026-5430**, **CVE-2026-87886**, **CVE-2026-91752**, **CVE-2026-13293**, **CVE-2026-19290** (this run), plus **CVE-2026-56711**, **CVE-2026-73324**, **CVE-2026-85706** and **CVE-2026-0310** carried over. **The shell has now been unavailable for five straight sweeps \u2014 this has stopped being a transient failure and should be treated as a standing defect.** Running `make_cve_notes.py` manually from Windows would clear the whole backlog.\n\n## References (verify here)\n- NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-13293\n- CVE.org: https://www.cve.org/CVERecord?id=CVE-2026-13293\n- MITRE: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-13293\n\n## Tags\n#cve #2026 #low #auto-stub #verified",
+   "sev": "Low",
+   "year": "2026",
+   "kev": false,
+   "apts": []
+  },
+  "CVE-2026-138716": {
+   "file": "Threat_Intel/CVEs/2026/Low/CVE-2026-138716.md",
+   "body": "# CVE-2026-138716\n\n> \u26a0\ufe0f **Auto-generated stub** \u2014 description below is from analyst knowledge and/or this vault's own context. **Verify against the authoritative sources linked at the bottom** before operational use.\n\n**Severity (assessed):** Low  \n**Year:** 2026\n\n## Summary\nAV26-1222 | WatchGuard Endpoint Security before 8.00.26.00013 | CVE-2026-138716: stack buffer overflow in the POP3 parser, remote code execution. No exploitation status given. |\n\n## Where it appears in this vault\n- `Threat_Intel/Vendor-Advisory-Roundup-CCCS-AV26-1214-1223-2026-12-02.md` \u2014 AV26-1222 | WatchGuard Endpoint Security before 8.00.26.00013 | CVE-2026-138716: stack buffer overflow in the POP3 parser, remote code execution. No exploitation status given. |\n- `Threat_Intel/Vendor-Advisory-Roundup-CCCS-AV26-1214-1223-2026-12-02.md` \u2014 WatchGuard CVE-2026-138716 is the one to prioritize of the four new entries: an endpoint agent parsing attacker-supplied POP3 traffic.\n- `Threat_Intel/Vendor-Advisory-Roundup-CCCS-AV26-1214-1223-2026-12-02.md` \u2014 advisory #cccs #citrix #xenserver #redhat #keycloak #watchguard #advantech #ics #CVE-2026-119781 #CVE-2026-119782 #CVE-2026-137709 #CVE-2026-138716\n\n## References (verify here)\n- NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-138716\n- CVE.org: https://www.cve.org/CVERecord?id=CVE-2026-138716\n- MITRE: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-138716\n\n## Tags\n#cve #2026 #low #auto-stub",
    "sev": "Low",
    "year": "2026",
    "kev": false,
@@ -6831,6 +6905,22 @@
    "kev": false,
    "apts": []
   },
+  "CVE-2026-119781": {
+   "file": "Threat_Intel/CVEs/2026/Unrated/CVE-2026-119781.md",
+   "body": "# CVE-2026-119781\n\n> \u26a0\ufe0f **Auto-generated stub** \u2014 description below is from analyst knowledge and/or this vault's own context. **Verify against the authoritative sources linked at the bottom** before operational use.\n\n**Severity (assessed):** Unrated  \n**Year:** 2026\n\n## Summary\nAV26-1223 | Citrix XenServer 8.4 and 9 | CVE-2026-119781, CVE-2026-119782, CVE-2026-137709. No CVSS or exploitation status given. |\n\n## Where it appears in this vault\n- `Threat_Intel/Vendor-Advisory-Roundup-CCCS-AV26-1214-1223-2026-12-02.md` \u2014 AV26-1223 | Citrix XenServer 8.4 and 9 | CVE-2026-119781, CVE-2026-119782, CVE-2026-137709. No CVSS or exploitation status given. |\n- `Threat_Intel/Vendor-Advisory-Roundup-CCCS-AV26-1214-1223-2026-12-02.md` \u2014 advisory #cccs #citrix #xenserver #redhat #keycloak #watchguard #advantech #ics #CVE-2026-119781 #CVE-2026-119782 #CVE-2026-137709 #CVE-2026-138716\n\n## References (verify here)\n- NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-119781\n- CVE.org: https://www.cve.org/CVERecord?id=CVE-2026-119781\n- MITRE: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119781\n\n## Tags\n#cve #2026 #unrated #auto-stub",
+   "sev": "",
+   "year": "2026",
+   "kev": false,
+   "apts": []
+  },
+  "CVE-2026-119782": {
+   "file": "Threat_Intel/CVEs/2026/Unrated/CVE-2026-119782.md",
+   "body": "# CVE-2026-119782\n\n> \u26a0\ufe0f **Auto-generated stub** \u2014 description below is from analyst knowledge and/or this vault's own context. **Verify against the authoritative sources linked at the bottom** before operational use.\n\n**Severity (assessed):** Unrated  \n**Year:** 2026\n\n## Summary\nAV26-1223 | Citrix XenServer 8.4 and 9 | CVE-2026-119781, CVE-2026-119782, CVE-2026-137709. No CVSS or exploitation status given. |\n\n## Where it appears in this vault\n- `Threat_Intel/Vendor-Advisory-Roundup-CCCS-AV26-1214-1223-2026-12-02.md` \u2014 AV26-1223 | Citrix XenServer 8.4 and 9 | CVE-2026-119781, CVE-2026-119782, CVE-2026-137709. No CVSS or exploitation status given. |\n- `Threat_Intel/Vendor-Advisory-Roundup-CCCS-AV26-1214-1223-2026-12-02.md` \u2014 advisory #cccs #citrix #xenserver #redhat #keycloak #watchguard #advantech #ics #CVE-2026-119781 #CVE-2026-119782 #CVE-2026-137709 #CVE-2026-138716\n\n## References (verify here)\n- NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-119782\n- CVE.org: https://www.cve.org/CVERecord?id=CVE-2026-119782\n- MITRE: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119782\n\n## Tags\n#cve #2026 #unrated #auto-stub",
+   "sev": "",
+   "year": "2026",
+   "kev": false,
+   "apts": []
+  },
   "CVE-2026-119952": {
    "file": "Threat_Intel/CVEs/2026/Unrated/CVE-2026-119952.md",
    "body": "# CVE-2026-119952\n\n> \u26a0\ufe0f **Auto-generated stub** \u2014 description below is from analyst knowledge and/or this vault's own context. **Verify against the authoritative sources linked at the bottom** before operational use.\n\n**Severity (assessed):** Unrated  \n**Year:** 2026\n\n## Summary\nNo local description captured yet. See references below.\n\n## Where it appears in this vault\n- _(referenced in vault; see search)_\n\n## References (verify here)\n- NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-119952\n- CVE.org: https://www.cve.org/CVERecord?id=CVE-2026-119952\n- MITRE: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119952\n\n## Tags\n#cve #2026 #unrated #auto-stub",
@@ -6951,6 +7041,22 @@
    "kev": false,
    "apts": []
   },
+  "CVE-2026-128061": {
+   "file": "Threat_Intel/CVEs/2026/Unrated/CVE-2026-128061.md",
+   "body": "# CVE-2026-128061\n\n> \u26a0\ufe0f **Auto-generated stub** \u2014 description below is from analyst knowledge and/or this vault's own context. **Verify against the authoritative sources linked at the bottom** before operational use.\n\n**Severity (assessed):** Unrated  \n**Year:** 2026\n\n## Summary\nNo local description captured yet. See references below.\n\n## Where it appears in this vault\n- _(referenced in vault; see search)_\n\n## References (verify here)\n- NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-128061\n- CVE.org: https://www.cve.org/CVERecord?id=CVE-2026-128061\n- MITRE: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-128061\n\n## Tags\n#cve #2026 #unrated #auto-stub",
+   "sev": "",
+   "year": "2026",
+   "kev": false,
+   "apts": []
+  },
+  "CVE-2026-128062": {
+   "file": "Threat_Intel/CVEs/2026/Unrated/CVE-2026-128062.md",
+   "body": "# CVE-2026-128062\n\n> \u26a0\ufe0f **Auto-generated stub** \u2014 description below is from analyst knowledge and/or this vault's own context. **Verify against the authoritative sources linked at the bottom** before operational use.\n\n**Severity (assessed):** Unrated  \n**Year:** 2026\n\n## Summary\nNo local description captured yet. See references below.\n\n## Where it appears in this vault\n- _(referenced in vault; see search)_\n\n## References (verify here)\n- NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-128062\n- CVE.org: https://www.cve.org/CVERecord?id=CVE-2026-128062\n- MITRE: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-128062\n\n## Tags\n#cve #2026 #unrated #auto-stub",
+   "sev": "",
+   "year": "2026",
+   "kev": false,
+   "apts": []
+  },
   "CVE-2026-12974": {
    "file": "Threat_Intel/CVEs/2026/Unrated/CVE-2026-12974.md",
    "body": "# CVE-2026-12974\n\n\u2705 **Verification:** Verified \u2014 3 independent sources\n\n> \u26a0\ufe0f **Auto-generated stub** \u2014 description below is from analyst knowledge and/or this vault's own context. **Verify against the authoritative sources linked at the bottom** before operational use.\n\n**Severity (assessed):** Unrated  \n**Year:** 2026\n\n## Summary\nNo local description captured yet. See references below.\n\n## Where it appears in this vault\n- _(referenced in vault; see search)_\n\n## References (verify here)\n- NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-12974\n- CVE.org: https://www.cve.org/CVERecord?id=CVE-2026-12974\n- MITRE: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-12974\n\n## Tags\n#cve #2026 #unrated #auto-stub #verified",
@@ -6962,6 +7068,14 @@
   "CVE-2026-13340": {
    "file": "Threat_Intel/CVEs/2026/Unrated/CVE-2026-13340.md",
    "body": "# CVE-2026-13340\n\n\u2705 **Verification:** Verified \u2014 3 independent sources\n\n> \u26a0\ufe0f **Auto-generated stub** \u2014 description below is from analyst knowledge and/or this vault's own context. **Verify against the authoritative sources linked at the bottom** before operational use.\n\n**Severity (assessed):** Unrated  \n**Year:** 2026\n\n## Summary\nA3 - .svgz skips the sanitiser entirely. CVE-2026-13340, fixed in 2.5.17 (NOT novel - corrected 2026-09-28).\n\n## Where it appears in this vault\n- `BugBounty/leads/goatclub-third-party-plugin-advisory-matches-leads.md` \u2014 A3 - .svgz skips the sanitiser entirely. CVE-2026-13340, fixed in 2.5.17 (NOT novel - corrected 2026-09-28).\n- `BugBounty/leads/goatclub-third-party-plugin-advisory-matches-leads.md` \u2014 register as \"patched 2.5.15\". BOTH are wrong. The svgz bypass is CVE-2026-13340 and was fixed in **2.5.17**; 2.5.15\n\n## References (verify here)\n- NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-13340\n- CVE.org: https://www.cve.org/CVERecord?id=CVE-2026-13340\n- MITRE: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-13340\n\n## Tags\n#cve #2026 #unrated #auto-stub #verified",
+   "sev": "",
+   "year": "2026",
+   "kev": false,
+   "apts": []
+  },
+  "CVE-2026-133442": {
+   "file": "Threat_Intel/CVEs/2026/Unrated/CVE-2026-133442.md",
+   "body": "# CVE-2026-133442\n\n> \u26a0\ufe0f **Auto-generated stub** \u2014 description below is from analyst knowledge and/or this vault's own context. **Verify against the authoritative sources linked at the bottom** before operational use.\n\n**Severity (assessed):** Unrated  \n**Year:** 2026\n\n## Summary\n2128355380421877793 | 2026-12-03 | @CVEnew | CVE-2026-133442 Hibernate ORM SQL injection | -> Threat_Intel/CVEs/2026/Unrated/CVEnew-2026-12-03-Synology-DSM-CMS-Participants-Database-Hibernate-ORM-IBM-Guardium-ruoyi-vue-pro.md\n\n## Where it appears in this vault\n- `X_Intel/x-intel-tracker.md` \u2014 2128355380421877793 | 2026-12-03 | @CVEnew | CVE-2026-133442 Hibernate ORM SQL injection | -> Threat_Intel/CVEs/2026/Unrated/CVEnew-2026-12-03-Synology-DSM-CMS-Participants-Database-Hibernate-ORM-IBM-Guardium-ruoyi-vue-pro.md\n\n## References (verify here)\n- NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-133442\n- CVE.org: https://www.cve.org/CVERecord?id=CVE-2026-133442\n- MITRE: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-133442\n\n## Tags\n#cve #2026 #unrated #auto-stub",
    "sev": "",
    "year": "2026",
    "kev": false,
@@ -6991,9 +7105,33 @@
    "kev": true,
    "apts": []
   },
+  "CVE-2026-13660": {
+   "file": "Threat_Intel/CVEs/2026/Unrated/CVE-2026-13660.md",
+   "body": "# CVE-2026-13660\n\n> \u26a0\ufe0f **Auto-generated stub** \u2014 description below is from analyst knowledge and/or this vault's own context. **Verify against the authoritative sources linked at the bottom** before operational use.\n\n**Severity (assessed):** Unrated  \n**Year:** 2026\n\n## Summary\n2128386520067260575 | 2026-12-03 | @CVEnew | CVE-2026-13660 Synology DSM CMS arbitrary file write | -> Threat_Intel/CVEs/2026/Unrated/CVEnew-2026-12-03-Synology-DSM-CMS-Participants-Database-Hibernate-ORM-IBM-Guardium-ruoyi-vue-pro.md\n\n## Where it appears in this vault\n- `X_Intel/x-intel-tracker.md` \u2014 2128386520067260575 | 2026-12-03 | @CVEnew | CVE-2026-13660 Synology DSM CMS arbitrary file write | -> Threat_Intel/CVEs/2026/Unrated/CVEnew-2026-12-03-Synology-DSM-CMS-Participants-Database-Hibernate-ORM-IBM-Guardium-ruoyi-vue-pro.md\n\n## References (verify here)\n- NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-13660\n- CVE.org: https://www.cve.org/CVERecord?id=CVE-2026-13660\n- MITRE: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-13660\n\n## Tags\n#cve #2026 #unrated #auto-stub",
+   "sev": "",
+   "year": "2026",
+   "kev": false,
+   "apts": []
+  },
+  "CVE-2026-137709": {
+   "file": "Threat_Intel/CVEs/2026/Unrated/CVE-2026-137709.md",
+   "body": "# CVE-2026-137709\n\n> \u26a0\ufe0f **Auto-generated stub** \u2014 description below is from analyst knowledge and/or this vault's own context. **Verify against the authoritative sources linked at the bottom** before operational use.\n\n**Severity (assessed):** Unrated  \n**Year:** 2026\n\n## Summary\nAV26-1223 | Citrix XenServer 8.4 and 9 | CVE-2026-119781, CVE-2026-119782, CVE-2026-137709. No CVSS or exploitation status given. |\n\n## Where it appears in this vault\n- `Threat_Intel/Vendor-Advisory-Roundup-CCCS-AV26-1214-1223-2026-12-02.md` \u2014 AV26-1223 | Citrix XenServer 8.4 and 9 | CVE-2026-119781, CVE-2026-119782, CVE-2026-137709. No CVSS or exploitation status given. |\n- `Threat_Intel/Vendor-Advisory-Roundup-CCCS-AV26-1214-1223-2026-12-02.md` \u2014 advisory #cccs #citrix #xenserver #redhat #keycloak #watchguard #advantech #ics #CVE-2026-119781 #CVE-2026-119782 #CVE-2026-137709 #CVE-2026-138716\n\n## References (verify here)\n- NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-137709\n- CVE.org: https://www.cve.org/CVERecord?id=CVE-2026-137709\n- MITRE: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-137709\n\n## Tags\n#cve #2026 #unrated #auto-stub",
+   "sev": "",
+   "year": "2026",
+   "kev": false,
+   "apts": []
+  },
   "CVE-2026-138004": {
    "file": "Threat_Intel/CVEs/2026/Unrated/CVE-2026-138004.md",
    "body": "# CVE-2026-138004\n\n> \u26a0\ufe0f **Auto-generated stub** \u2014 description below is from analyst knowledge and/or this vault's own context. **Verify against the authoritative sources linked at the bottom** before operational use.\n\n**Severity (assessed):** Unrated  \n**Year:** 2026\n\n## Summary\n2126558913407418602 | 2026-11-28 | @CVEnew | CVE-2026-138004 TRENDnet TEW-751DR/TEW-733GR soap.cgi | -> Threat_Intel/CVEs/2026/Unrated/CVEnew-2026-11-28-bigcommerce-api-mcp-TRENDnet-TEW-751DR-Themify-Base-CVE-2026-138034-138004-123654.md\n\n## Where it appears in this vault\n- `X_Intel/x-intel-tracker.md` \u2014 2126558913407418602 | 2026-11-28 | @CVEnew | CVE-2026-138004 TRENDnet TEW-751DR/TEW-733GR soap.cgi | -> Threat_Intel/CVEs/2026/Unrated/CVEnew-2026-11-28-bigcommerce-api-mcp-TRENDnet-TEW-751DR-Themify-Base-CVE-2026-138034-138004-123654.md\n\n## References (verify here)\n- NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-138004\n- CVE.org: https://www.cve.org/CVERecord?id=CVE-2026-138004\n- MITRE: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-138004\n\n## Tags\n#cve #2026 #unrated #auto-stub",
+   "sev": "",
+   "year": "2026",
+   "kev": false,
+   "apts": []
+  },
+  "CVE-2026-142687": {
+   "file": "Threat_Intel/CVEs/2026/Unrated/CVE-2026-142687.md",
+   "body": "# CVE-2026-142687\n\n> \u26a0\ufe0f **Auto-generated stub** \u2014 description below is from analyst knowledge and/or this vault's own context. **Verify against the authoritative sources linked at the bottom** before operational use.\n\n**Severity (assessed):** Unrated  \n**Year:** 2026\n\n## Summary\n2128355375858548745 | 2026-12-03 | @CVEnew | CVE-2026-142687 ruoyi-vue-pro user functions | -> Threat_Intel/CVEs/2026/Unrated/CVEnew-2026-12-03-Synology-DSM-CMS-Participants-Database-Hibernate-ORM-IBM-Guardium-ruoyi-vue-pro.md\n\n## Where it appears in this vault\n- `X_Intel/x-intel-tracker.md` \u2014 2128355375858548745 | 2026-12-03 | @CVEnew | CVE-2026-142687 ruoyi-vue-pro user functions | -> Threat_Intel/CVEs/2026/Unrated/CVEnew-2026-12-03-Synology-DSM-CMS-Participants-Database-Hibernate-ORM-IBM-Guardium-ruoyi-vue-pro.md\n\n## References (verify here)\n- NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-142687\n- CVE.org: https://www.cve.org/CVERecord?id=CVE-2026-142687\n- MITRE: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-142687\n\n## Tags\n#cve #2026 #unrated #auto-stub",
    "sev": "",
    "year": "2026",
    "kev": false,
@@ -7039,6 +7177,14 @@
    "kev": false,
    "apts": []
   },
+  "CVE-2026-16549": {
+   "file": "Threat_Intel/CVEs/2026/Unrated/CVE-2026-16549.md",
+   "body": "# CVE-2026-16549\n\n> \u26a0\ufe0f **Auto-generated stub** \u2014 description below is from analyst knowledge and/or this vault's own context. **Verify against the authoritative sources linked at the bottom** before operational use.\n\n**Severity (assessed):** Unrated  \n**Year:** 2026\n\n## Summary\n2128386522202144824 | 2026-12-03 | @CVEnew | CVE-2026-16549 Synology DSM CMS missing authorization | -> Threat_Intel/CVEs/2026/Unrated/CVEnew-2026-12-03-Synology-DSM-CMS-Participants-Database-Hibernate-ORM-IBM-Guardium-ruoyi-vue-pro.md\n\n## Where it appears in this vault\n- `X_Intel/x-intel-tracker.md` \u2014 2128386522202144824 | 2026-12-03 | @CVEnew | CVE-2026-16549 Synology DSM CMS missing authorization | -> Threat_Intel/CVEs/2026/Unrated/CVEnew-2026-12-03-Synology-DSM-CMS-Participants-Database-Hibernate-ORM-IBM-Guardium-ruoyi-vue-pro.md\n\n## References (verify here)\n- NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-16549\n- CVE.org: https://www.cve.org/CVERecord?id=CVE-2026-16549\n- MITRE: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-16549\n\n## Tags\n#cve #2026 #unrated #auto-stub",
+   "sev": "",
+   "year": "2026",
+   "kev": false,
+   "apts": []
+  },
   "CVE-2026-16577": {
    "file": "Threat_Intel/CVEs/2026/Unrated/CVE-2026-16577.md",
    "body": "# CVE-2026-16577\n\n\u2705 **Verification:** Verified \u2014 4 independent sources\n\n> \u26a0\ufe0f **Auto-generated stub** \u2014 description below is from analyst knowledge and/or this vault's own context. **Verify against the authoritative sources linked at the bottom** before operational use.\n\n**Severity (assessed):** Unrated  \n**Year:** 2026\n\n## Summary\nCVE-2026-16577** \u2014 Dokan: AI Powered WooCommerce Multivendor Marketplace WordPress plugin **before 5.0.14** does not validate a client-supplied payment amount against the vendor value. (@CVEnew `2090725049611460789`, 08-21). *Business-logic price-tampering flaw; niche plugin. Flagged for CVE-note generation.*\n\n## Where it appears in this vault\n- `X_Intel/x-intel-2026-08-21.md` \u2014 CVE-2026-16577** \u2014 Dokan: AI Powered WooCommerce Multivendor Marketplace WordPress plugin **before 5.0.14** does not validate a client-supplied payment amount against the vendor value. (@CVEnew `2090725049611460789`, 08-21). *Business-logic price-tampering flaw; niche plugin. Flagged for CVE-note generation.*\n- `X_Intel/x-intel-tracker.md` \u2014 2090725049611460789 | 2026-08-21 | @CVEnew | CVE-2026-16577 Dokan AI WooCommerce Multivendor WP plugin <5.0.14 \u2014 client-supplied payment amount not validated | -> X_Intel/x-intel-2026-08-21.md (logged, flagged for CVE-note generation)\n- `X_Intel/x-intel-tracker.md` \u2014 Notes: 18 created / 5 appended. New CVEs referenced: CVE-2026-69836, CVE-2026-19490, CVE-2026-19489, CVE-2026-73570, CVE-2026-64849, CVE-2026-32475, CVE-2026-16577. Non-CVE advisories: GHSA-864f-rcv7-6rh4 (isolated-vm), RUSTSEC-2026-0260 (arrayref/proc-macro1). Existing CVEs re-referenced: CVE-2026-19478 (now exploited), CVE-2026-69414/50656 (ShieldBreak, still unpatched), CVE-2026-68820 (KEV), CVE-2025-62593 (Ray, cross-ref).\n\n## References (verify here)\n- NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-16577\n- CVE.org: https://www.cve.org/CVERecord?id=CVE-2026-16577\n- MITRE: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-16577\n\n## Tags\n#cve #2026 #unrated #auto-stub #verified",
@@ -7066,6 +7212,14 @@
   "CVE-2026-18685": {
    "file": "Threat_Intel/CVEs/2026/Unrated/CVE-2026-18685.md",
    "body": "# CVE-2026-18685\n\n\u2705 **Verification:** Verified \u2014 3 independent sources\n\n> \u26a0\ufe0f **Auto-generated stub** \u2014 description below is from analyst knowledge and/or this vault's own context. **Verify against the authoritative sources linked at the bottom** before operational use.\n\n**Severity (assessed):** Unrated  \n**Year:** 2026\n\n## Summary\nGL.iNet GL-MT3000 CVE-2026-18685 / CVE-2026-18684 (companion command-injection CVEs) \u2014 captured in the CVE-2026-18686 note's \"Related\" section.\n\n## Where it appears in this vault\n- `X_Intel/x-intel-2026-08-08.md` \u2014 GL.iNet GL-MT3000 CVE-2026-18685 / CVE-2026-18684 (companion command-injection CVEs) \u2014 captured in the CVE-2026-18686 note's \"Related\" section.\n\n## References (verify here)\n- NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-18685\n- CVE.org: https://www.cve.org/CVERecord?id=CVE-2026-18685\n- MITRE: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-18685\n\n## Tags\n#cve #2026 #unrated #auto-stub #verified",
+   "sev": "",
+   "year": "2026",
+   "kev": false,
+   "apts": []
+  },
+  "CVE-2026-18919": {
+   "file": "Threat_Intel/CVEs/2026/Unrated/CVE-2026-18919.md",
+   "body": "# CVE-2026-18919\n\n> \u26a0\ufe0f **Auto-generated stub** \u2014 description below is from analyst knowledge and/or this vault's own context. **Verify against the authoritative sources linked at the bottom** before operational use.\n\n**Severity (assessed):** Unrated  \n**Year:** 2026\n\n## Summary\n2128386524303519978 | 2026-12-03 | @CVEnew | CVE-2026-18919 Synology DSM CMS SQL injection | -> Threat_Intel/CVEs/2026/Unrated/CVEnew-2026-12-03-Synology-DSM-CMS-Participants-Database-Hibernate-ORM-IBM-Guardium-ruoyi-vue-pro.md\n\n## Where it appears in this vault\n- `X_Intel/x-intel-tracker.md` \u2014 2128386524303519978 | 2026-12-03 | @CVEnew | CVE-2026-18919 Synology DSM CMS SQL injection | -> Threat_Intel/CVEs/2026/Unrated/CVEnew-2026-12-03-Synology-DSM-CMS-Participants-Database-Hibernate-ORM-IBM-Guardium-ruoyi-vue-pro.md\n\n## References (verify here)\n- NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-18919\n- CVE.org: https://www.cve.org/CVERecord?id=CVE-2026-18919\n- MITRE: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-18919\n\n## Tags\n#cve #2026 #unrated #auto-stub",
    "sev": "",
    "year": "2026",
    "kev": false,
@@ -7991,6 +8145,14 @@
    "kev": true,
    "apts": []
   },
+  "CVE-2026-84874": {
+   "file": "Threat_Intel/CVEs/2026/Unrated/CVE-2026-84874.md",
+   "body": "# CVE-2026-84874\n\n> \u26a0\ufe0f **Auto-generated stub** \u2014 description below is from analyst knowledge and/or this vault's own context. **Verify against the authoritative sources linked at the bottom** before operational use.\n\n**Severity (assessed):** Unrated  \n**Year:** 2026\n\n## Summary\n2128355378165342549 | 2026-12-03 | @CVEnew | CVE-2026-84874 IBM Guardium weak credential generation | -> Threat_Intel/CVEs/2026/Unrated/CVEnew-2026-12-03-Synology-DSM-CMS-Participants-Database-Hibernate-ORM-IBM-Guardium-ruoyi-vue-pro.md\n\n## Where it appears in this vault\n- `X_Intel/x-intel-tracker.md` \u2014 2128355378165342549 | 2026-12-03 | @CVEnew | CVE-2026-84874 IBM Guardium weak credential generation | -> Threat_Intel/CVEs/2026/Unrated/CVEnew-2026-12-03-Synology-DSM-CMS-Participants-Database-Hibernate-ORM-IBM-Guardium-ruoyi-vue-pro.md\n\n## References (verify here)\n- NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-84874\n- CVE.org: https://www.cve.org/CVERecord?id=CVE-2026-84874\n- MITRE: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-84874\n\n## Tags\n#cve #2026 #unrated #auto-stub",
+   "sev": "",
+   "year": "2026",
+   "kev": false,
+   "apts": []
+  },
   "CVE-2026-85103": {
    "file": "Threat_Intel/CVEs/2026/Unrated/CVE-2026-85103.md",
    "body": "# CVE-2026-85103\n\n\u2705 **Verification:** Verified \u2014 3 independent sources\n\n> \u26a0\ufe0f **Auto-generated stub** \u2014 description below is from analyst knowledge and/or this vault's own context. **Verify against the authoritative sources linked at the bottom** before operational use.\n\n**Severity (assessed):** Unrated  \n**Year:** 2026\n\n## Summary\nNo local description captured yet. See references below.\n\n## Where it appears in this vault\n- _(referenced in vault; see search)_\n\n## References (verify here)\n- NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-85103\n- CVE.org: https://www.cve.org/CVERecord?id=CVE-2026-85103\n- MITRE: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-85103\n\n## Tags\n#cve #2026 #unrated #auto-stub #verified",
@@ -8207,6 +8369,30 @@
    "kev": true,
    "apts": []
   },
+  "CVE-2026-96905": {
+   "file": "Threat_Intel/CVEs/2026/Unrated/CVE-2026-96905.md",
+   "body": "# CVE-2026-96905\n\n> \u26a0\ufe0f **Auto-generated stub** \u2014 description below is from analyst knowledge and/or this vault's own context. **Verify against the authoritative sources linked at the bottom** before operational use.\n\n**Severity (assessed):** Unrated  \n**Year:** 2026\n\n## Summary\n2128370256271863936 | 2026-12-03 | @CVEnew | CVE-2026-96905 Participants Database WP plugin search field disclosure | -> Threat_Intel/CVEs/2026/Unrated/CVEnew-2026-12-03-Synology-DSM-CMS-Participants-Database-Hibernate-ORM-IBM-Guardium-ruoyi-vue-pro.md\n\n## Where it appears in this vault\n- `X_Intel/x-intel-tracker.md` \u2014 2128370256271863936 | 2026-12-03 | @CVEnew | CVE-2026-96905 Participants Database WP plugin search field disclosure | -> Threat_Intel/CVEs/2026/Unrated/CVEnew-2026-12-03-Synology-DSM-CMS-Participants-Database-Hibernate-ORM-IBM-Guardium-ruoyi-vue-pro.md\n\n## References (verify here)\n- NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-96905\n- CVE.org: https://www.cve.org/CVERecord?id=CVE-2026-96905\n- MITRE: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-96905\n\n## Tags\n#cve #2026 #unrated #auto-stub",
+   "sev": "",
+   "year": "2026",
+   "kev": false,
+   "apts": []
+  },
+  "CVE-2026-96906": {
+   "file": "Threat_Intel/CVEs/2026/Unrated/CVE-2026-96906.md",
+   "body": "# CVE-2026-96906\n\n> \u26a0\ufe0f **Auto-generated stub** \u2014 description below is from analyst knowledge and/or this vault's own context. **Verify against the authoritative sources linked at the bottom** before operational use.\n\n**Severity (assessed):** Unrated  \n**Year:** 2026\n\n## Summary\n2128370254183088243 | 2026-12-03 | @CVEnew | CVE-2026-96906 Participants Database image URL validation | -> Threat_Intel/CVEs/2026/Unrated/CVEnew-2026-12-03-Synology-DSM-CMS-Participants-Database-Hibernate-ORM-IBM-Guardium-ruoyi-vue-pro.md\n\n## Where it appears in this vault\n- `X_Intel/x-intel-tracker.md` \u2014 2128370254183088243 | 2026-12-03 | @CVEnew | CVE-2026-96906 Participants Database image URL validation | -> Threat_Intel/CVEs/2026/Unrated/CVEnew-2026-12-03-Synology-DSM-CMS-Participants-Database-Hibernate-ORM-IBM-Guardium-ruoyi-vue-pro.md\n\n## References (verify here)\n- NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-96906\n- CVE.org: https://www.cve.org/CVERecord?id=CVE-2026-96906\n- MITRE: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-96906\n\n## Tags\n#cve #2026 #unrated #auto-stub",
+   "sev": "",
+   "year": "2026",
+   "kev": false,
+   "apts": []
+  },
+  "CVE-2026-96907": {
+   "file": "Threat_Intel/CVEs/2026/Unrated/CVE-2026-96907.md",
+   "body": "# CVE-2026-96907\n\n> \u26a0\ufe0f **Auto-generated stub** \u2014 description below is from analyst knowledge and/or this vault's own context. **Verify against the authoritative sources linked at the bottom** before operational use.\n\n**Severity (assessed):** Unrated  \n**Year:** 2026\n\n## Summary\n2128370252127908277 | 2026-12-03 | @CVEnew | CVE-2026-96907 Participants Database signup mass assignment | -> Threat_Intel/CVEs/2026/Unrated/CVEnew-2026-12-03-Synology-DSM-CMS-Participants-Database-Hibernate-ORM-IBM-Guardium-ruoyi-vue-pro.md\n\n## Where it appears in this vault\n- `X_Intel/x-intel-tracker.md` \u2014 2128370252127908277 | 2026-12-03 | @CVEnew | CVE-2026-96907 Participants Database signup mass assignment | -> Threat_Intel/CVEs/2026/Unrated/CVEnew-2026-12-03-Synology-DSM-CMS-Participants-Database-Hibernate-ORM-IBM-Guardium-ruoyi-vue-pro.md\n\n## References (verify here)\n- NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-96907\n- CVE.org: https://www.cve.org/CVERecord?id=CVE-2026-96907\n- MITRE: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-96907\n\n## Tags\n#cve #2026 #unrated #auto-stub",
+   "sev": "",
+   "year": "2026",
+   "kev": false,
+   "apts": []
+  },
   "CVE-2026-96934": {
    "file": "Threat_Intel/CVEs/2026/Unrated/CVE-2026-96934.md",
    "body": "# CVE-2026-96934\n\n\u2705 **Verification:** Verified \u2014 3 independent sources\n\n> \u26a0\ufe0f **Auto-generated stub** \u2014 description below is from analyst knowledge and/or this vault's own context. **Verify against the authoritative sources linked at the bottom** before operational use.\n\n**Severity (assessed):** Unrated  \n**Year:** 2026\n\n## Summary\nNo local description captured yet. See references below.\n\n## Where it appears in this vault\n- _(referenced in vault; see search)_\n\n## References (verify here)\n- NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-96934\n- CVE.org: https://www.cve.org/CVERecord?id=CVE-2026-96934\n- MITRE: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-96934\n\n## Tags\n#cve #2026 #unrated #auto-stub #verified",
@@ -8258,94 +8444,94 @@
  },
  "recent": [
   {
-   "title": "NCSC-NL-AI-Driven-Attack-Frameworks-Lab-Test-Website-Defacement-1-Minute-GitLab-Takeover-35-Minutes-2026-11",
-   "file": "Guides/AI-BugBounty/NCSC-NL-AI-Driven-Attack-Frameworks-Lab-Test-Website-Defacement-1-Minute-GitLab-Takeover-35-Minutes-2026-11.md",
+   "title": "Perplexity-Autonomous-LLM-Agent-Attack-Cloud-AI-Credential-Harvesting-2026-12",
+   "file": "Guides/AI-BugBounty/Perplexity-Autonomous-LLM-Agent-Attack-Cloud-AI-Credential-Harvesting-2026-12.md",
    "cat": "ai-bugbounty",
-   "ts": "2026-11-28"
+   "ts": "2026-12-03"
   },
   {
-   "title": "Vendor-Advisory-Roundup-CCCS-AV26-1212-2026-11-27",
-   "file": "Threat_Intel/Vendor-Advisory-Roundup-CCCS-AV26-1212-2026-11-27.md",
+   "title": "FBI-Warning-Scammers-Impersonating-European-Venture-Capitalists-US-Startups-2026-12",
+   "file": "Guides/phishing/FBI-Warning-Scammers-Impersonating-European-Venture-Capitalists-US-Startups-2026-12.md",
+   "cat": "technique",
+   "ts": "2026-12-03"
+  },
+  {
+   "title": "HyperText-Mischief-Language-Attacking-15-HTML-Sanitizers-DOM-Clobbering-Entity-Overflow-PortSwigger-2026-12",
+   "file": "Guides/WebSec/HyperText-Mischief-Language-Attacking-15-HTML-Sanitizers-DOM-Clobbering-Entity-Overflow-PortSwigger-2026-12.md",
+   "cat": "technique",
+   "ts": "2026-12-03"
+  },
+  {
+   "title": "CISA-Alert-Agentic-Offensive-Frameworks-ARTEX-Cairn-PentAGI-HexStrike-CyberStrikeAI-2026-11",
+   "file": "Threat_Intel/CISA-Alert-Agentic-Offensive-Frameworks-ARTEX-Cairn-PentAGI-HexStrike-CyberStrikeAI-2026-11.md",
    "cat": "other",
-   "ts": "2026-11-28"
+   "ts": "2026-12-03"
   },
   {
-   "title": "AFP-Agence-France-Presse-AFP-Forum-Content-Platform-Intrusion-2026-11",
-   "file": "Threat_Intel/Breaches/AFP-Agence-France-Presse-AFP-Forum-Content-Platform-Intrusion-2026-11.md",
+   "title": "NSA-Post-Quantum-Migration-Urgency-AI-Firms-Undisclosed-Cryptography-Discoveries-2026-12",
+   "file": "Threat_Intel/NSA-Post-Quantum-Migration-Urgency-AI-Firms-Undisclosed-Cryptography-Discoveries-2026-12.md",
+   "cat": "other",
+   "ts": "2026-12-03"
+  },
+  {
+   "title": "Vendor-Advisory-Roundup-CCCS-AV26-1214-1223-2026-12-02",
+   "file": "Threat_Intel/Vendor-Advisory-Roundup-CCCS-AV26-1214-1223-2026-12-02.md",
+   "cat": "other",
+   "ts": "2026-12-03"
+  },
+  {
+   "title": "Storm-3358-ARTEX-Financial-Sector-WISP-vshell-AdaptixC2-2026-11",
+   "file": "Threat_Intel/APT_Groups/Storm-3358-ARTEX-Financial-Sector-WISP-vshell-AdaptixC2-2026-11.md",
+   "cat": "malware",
+   "ts": "2026-12-03"
+  },
+  {
+   "title": "TGR-STA-1128-Bauxite-Cyber-Av3ngers-US-UK-Water-Energy-ICS-Campaign-Unit42-2026-12",
+   "file": "Threat_Intel/APT_Groups/TGR-STA-1128-Bauxite-Cyber-Av3ngers-US-UK-Water-Energy-ICS-Campaign-Unit42-2026-12.md",
+   "cat": "malware",
+   "ts": "2026-12-03"
+  },
+  {
+   "title": "Accenture-Foxconn-Breaches-Confirmed-After-Ransomware-Claims-2026-12",
+   "file": "Threat_Intel/Breaches/Accenture-Foxconn-Breaches-Confirmed-After-Ransomware-Claims-2026-12.md",
    "cat": "breach",
-   "ts": "2026-11-28"
+   "ts": "2026-12-03"
   },
   {
-   "title": "Azure-Entra-Mass-Exfiltration-TheHatman-Infostealer-Credentials-2026",
-   "file": "Threat_Intel/Breaches/Azure-Entra-Mass-Exfiltration-TheHatman-Infostealer-Credentials-2026.md",
+   "title": "BRED-Banque-Populaire-Cyberattack-Customer-Identity-IBAN-2026-12",
+   "file": "Threat_Intel/Breaches/BRED-Banque-Populaire-Cyberattack-Customer-Identity-IBAN-2026-12.md",
    "cat": "breach",
-   "ts": "2026-11-28"
+   "ts": "2026-12-03"
   },
   {
-   "title": "Binance-6.3B-Crypto-Heist-TraderTraitor-DPRK-2026-10",
-   "file": "Threat_Intel/Breaches/Binance-6.3B-Crypto-Heist-TraderTraitor-DPRK-2026-10.md",
+   "title": "College-Board-Breach-CSS-Profile-Accounts-ARTEX-Suspected-2026-11",
+   "file": "Threat_Intel/Breaches/College-Board-Breach-CSS-Profile-Accounts-ARTEX-Suspected-2026-11.md",
    "cat": "breach",
-   "ts": "2026-11-28"
+   "ts": "2026-12-03"
   },
   {
-   "title": "easyDNS-AWS-Account-Breach-easyRoute53-Customer-AWS-Keys-2026-11",
-   "file": "Threat_Intel/Breaches/easyDNS-AWS-Account-Breach-easyRoute53-Customer-AWS-Keys-2026-11.md",
+   "title": "Com-Network-Region-Sud-Student-Tablet-Provider-488K-Records-Forum-Sale-2026-12",
+   "file": "Threat_Intel/Breaches/Com-Network-Region-Sud-Student-Tablet-Provider-488K-Records-Forum-Sale-2026-12.md",
    "cat": "breach",
-   "ts": "2026-11-28"
+   "ts": "2026-12-03"
   },
   {
-   "title": "Flight-Centre-Third-Party-Accommodation-Booking-System-Breach-500K-Names-2026-11",
-   "file": "Threat_Intel/Breaches/Flight-Centre-Third-Party-Accommodation-Booking-System-Breach-500K-Names-2026-11.md",
+   "title": "Forum-Claims-2026-12-03-Sagawa-Express-Draugiem-TransUnion-N0n-Saia-Emperador",
+   "file": "Threat_Intel/Breaches/Forum-Claims-2026-12-03-Sagawa-Express-Draugiem-TransUnion-N0n-Saia-Emperador.md",
    "cat": "breach",
-   "ts": "2026-11-28"
+   "ts": "2026-12-03"
   },
   {
-   "title": "Forum-Claims-2026-11-28-SOS-Oxygene-Fittleworth-Medical-INFILE-COBAO-Zhalaite-Hospital",
-   "file": "Threat_Intel/Breaches/Forum-Claims-2026-11-28-SOS-Oxygene-Fittleworth-Medical-INFILE-COBAO-Zhalaite-Hospital.md",
+   "title": "Identity-Verification-Vendor-153M-Drivers-Licence-Scans-Dark-Web-2026",
+   "file": "Threat_Intel/Breaches/Identity-Verification-Vendor-153M-Drivers-Licence-Scans-Dark-Web-2026.md",
    "cat": "breach",
-   "ts": "2026-11-28"
+   "ts": "2026-12-03"
   },
   {
-   "title": "Japan-Education-Ministry-MEXT-Government-Procurement-System-Breach-2026-11",
-   "file": "Threat_Intel/Breaches/Japan-Education-Ministry-MEXT-Government-Procurement-System-Breach-2026-11.md",
+   "title": "Kyiv-Electricity-Distributor-Website-Attack-During-Power-Outages-2026-12",
+   "file": "Threat_Intel/Breaches/Kyiv-Electricity-Distributor-Website-Attack-During-Power-Outages-2026-12.md",
    "cat": "breach",
-   "ts": "2026-11-28"
-  },
-  {
-   "title": "Kenya-eCitizen-Identity-Records-32M-Dark-Web-Leak-Reported-2026-11",
-   "file": "Threat_Intel/Breaches/Kenya-eCitizen-Identity-Records-32M-Dark-Web-Leak-Reported-2026-11.md",
-   "cat": "breach",
-   "ts": "2026-11-28"
-  },
-  {
-   "title": "LWS-French-Hosting-Provider-Intrusion-Domain-Holder-Contacts-2026-11",
-   "file": "Threat_Intel/Breaches/LWS-French-Hosting-Provider-Intrusion-Domain-Holder-Contacts-2026-11.md",
-   "cat": "breach",
-   "ts": "2026-11-28"
-  },
-  {
-   "title": "pCloud-Pass-Cyberattack-User-Emails-Exposed-Suspicious-Logins-2026-11",
-   "file": "Threat_Intel/Breaches/pCloud-Pass-Cyberattack-User-Emails-Exposed-Suspicious-Logins-2026-11.md",
-   "cat": "breach",
-   "ts": "2026-11-28"
-  },
-  {
-   "title": "SAP-Security-Incident-GitHub-Project-Granite-Source-Code-Signing-Keys-2026-11",
-   "file": "Threat_Intel/Breaches/SAP-Security-Incident-GitHub-Project-Granite-Source-Code-Signing-Keys-2026-11.md",
-   "cat": "breach",
-   "ts": "2026-11-28"
-  },
-  {
-   "title": "CVE-2026-136716-Drupal-Core-Installer-Site-Takeover-Exploited-SA-CORE-2026-019-2026-11",
-   "file": "Threat_Intel/CVEs/2026/Critical/CVE-2026-136716-Drupal-Core-Installer-Site-Takeover-Exploited-SA-CORE-2026-019-2026-11.md",
-   "cat": "cve",
-   "ts": "2026-11-28"
-  },
-  {
-   "title": "Cacti-1.2.31-Unpatched-Zero-Day-Guest-Access-RCE-Public-PoC-2026-11",
-   "file": "Threat_Intel/CVEs/2026/Unrated/Cacti-1.2.31-Unpatched-Zero-Day-Guest-Access-RCE-Public-PoC-2026-11.md",
-   "cat": "cve",
-   "ts": "2026-11-28"
+   "ts": "2026-12-03"
   }
  ],
  "kev_referenced": [
@@ -9664,6 +9850,13 @@
    "cves": 979,
    "breaches": 272,
    "malware": 231
+  },
+  {
+   "date": "2026-12-03",
+   "intel_items": 2812,
+   "cves": 1003,
+   "breaches": 278,
+   "malware": 234
   }
  ]
 }
