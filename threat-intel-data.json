@@ -1,77 +1,77 @@
 {
- "generated": "2026-12-06 20:45",
- "today": "2026-12-06",
+ "generated": "2026-12-08 20:45",
+ "today": "2026-12-08",
  "vault": "CyberSec Vault",
  "snapshot": {
   "apt_groups": 21,
-  "cves": 1003,
-  "breaches": 278,
+  "cves": 1014,
+  "breaches": 284,
   "malware": 234,
-  "supplychain": 92,
+  "supplychain": 93,
   "tools": 104,
   "commands": 14,
-  "guides": 383,
-  "intel_items": 2812,
-  "kev": 221
+  "guides": 385,
+  "intel_items": 2865,
+  "kev": 222
  },
  "windows": {
   "week": {
-   "total": 69,
+   "total": 122,
    "by_cat": {
-    "breach": 11,
-    "cve": 22,
-    "other": 18,
+    "breach": 33,
+    "cve": 33,
+    "other": 26,
     "malware": 7,
-    "misc": 9,
-    "technique": 2
+    "misc": 18,
+    "technique": 3,
+    "supplychain": 2
    },
    "by_src": {}
   },
   "month": {
-   "total": 365,
+   "total": 354,
    "by_cat": {
-    "cve": 116,
-    "command": 1,
-    "ai-bugbounty": 23,
-    "malware": 47,
-    "breach": 111,
-    "misc": 28,
-    "technique": 7,
-    "other": 24,
+    "malware": 36,
+    "cve": 108,
+    "breach": 118,
+    "technique": 6,
+    "ai-bugbounty": 13,
     "tool": 3,
-    "supplychain": 5
+    "supplychain": 7,
+    "misc": 33,
+    "other": 30
    },
    "by_src": {}
   },
   "year": {
-   "total": 2807,
+   "total": 2860,
    "by_cat": {
     "ai-bugbounty": 210,
     "malware": 359,
-    "other": 152,
+    "other": 160,
     "tool": 74,
-    "misc": 394,
+    "misc": 403,
     "command": 7,
-    "technique": 171,
-    "breach": 462,
-    "supplychain": 133,
-    "cve": 845
+    "technique": 172,
+    "breach": 484,
+    "supplychain": 135,
+    "cve": 856
    },
    "by_src": {}
   },
   "all": {
-   "total": 2812,
+   "total": 2865,
    "by_cat": {
     "ai-bugbounty": 211,
     "malware": 359,
-    "other": 152,
+    "other": 160,
     "tool": 74,
-    "misc": 395,
+    "misc": 404,
     "command": 7,
-    "technique": 173,
-    "cve": 846,
-    "breach": 462,
-    "supplychain": 133
+    "technique": 174,
+    "cve": 857,
+    "breach": 484,
+    "supplychain": 135
    },
    "by_src": {}
   }
@@ -1858,9 +1858,9 @@
   ]
  },
  "cve_sev": {
-  "Critical": 357,
+  "Critical": 358,
   "High": 249,
-  "Low": 41,
+  "Low": 42,
   "Medium": 27
  },
  "cve_year": {
@@ -1877,7 +1877,7 @@
   "2023": 22,
   "2024": 20,
   "2025": 44,
-  "2026": 851
+  "2026": 862
  },
  "cve_month": {
   "2025-10": 1,
@@ -1889,12 +1889,12 @@
   "2026-09": 160,
   "2026-10": 285,
   "2026-11": 123,
-  "2026-12": 22
+  "2026-12": 33
  },
  "top_cve": [
   {
    "id": "CVE-2026-109618",
-   "n": 72,
+   "n": 73,
    "sev": "Critical",
    "kev": true
   },
@@ -3531,6 +3531,14 @@
   "CVE-2026-124827": {
    "file": "Threat_Intel/CVEs/2026/Critical/CVE-2026-124827-Django4Shell-GeoDjango-Form-Validation-RCE-2026-12.md",
    "body": "# CVE-2026-124827 \"Django4Shell\": RCE via GeoDjango Form Validation\n\n> Source: [The Hacker News](https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html) \u2014 Wed, 02 Dec 2026 19:00:23 +0530\n> Source: [Canadian Centre for Cyber Security](https://cyber.gc.ca/en/alerts-advisories/django-security-advisory-av26-1219) \u2014 2026-12-02T15:36:41Z (AV26-1219)\n\n**Type:** CVE | **Product:** Django before 5.2.20, before 6.0.11, before 6.1.4 | **Severity:** Critical (CVSS 9.0)\n\n## Summary\n- Django released 6.1.4, 6.0.11 and 5.2.20 to fix seven vulnerabilities.\n- The critical one, CVE-2026-124827, allows remote code execution through GeoDjango form validation. It is described as an incomplete fix of an earlier issue.\n- Named Django4shell by Mohamed K. Fathy of Robusta Technology Group.\n- Exploitation status not in the excerpt. Snyk also published on it on 2026-12-02 (outside this sweep window).\n\n## Exposure check\n- Only apps that use `django.contrib.gis` forms and fields are in the affected path, going by the headline. Confirm against the Django advisory.\n- `pip show django` or check lockfiles for versions below the fixed releases.\n\n## Bug bounty angle\n- Look for GeoDjango on targets with map or location features (geometry fields, WKT or GeoJSON input in forms). Test only within program rules for known CVEs.\n\n## Tags\n#cve #django #geodjango #rce #python #critical #CVE-2026-124827",
+   "sev": "Critical",
+   "year": "2026",
+   "kev": false,
+   "apts": []
+  },
+  "CVE-2026-125690": {
+   "file": "Threat_Intel/CVEs/2026/Critical/CVE-2026-125690-TeamViewer-Unauthenticated-RCE-Chain-CVSS-10-TV-2026-1017-2026-12.md",
+   "body": "# CVE-2026-125690: TeamViewer unauthenticated RCE chain (CVSS 10.0, TV-2026-1017)\n\n> Source: [Clubic](https://www.clubic.com/actualite-643099-une-faille-de-gravite-maximale-pousse-teamviewer-a-bloquer-certaines-connexions-mettez-vite-le-logiciel-a-jour.html) \u2014 Mon, 07 Dec 2026 13:24 GMT\n\n**Type:** CVE | **Product:** TeamViewer Remote, Tensor, ONE | **Severity:** Critical (CVSS 10.0)\n\n## Summary\n- TeamViewer bulletin TV-2026-1017 (2026-12-07). Vulnerability chain reported through TeamViewer's bug bounty program.\n- Remote code execution without authentication or user interaction.\n- Fixed: 15.84.7 or later on Windows, macOS, Linux (Full Client, Host, QuickSupport, Portable). Branches 13, 14 and the Windows 7/8 branch also fixed (versions not given in the article).\n- TeamViewer restricted server-side connections: only devices that previously connected to a vulnerable machine can still connect.\n- No signs of exploitation reported. Technical details withheld until customers patch.\n\n## Defender actions\n- Update to 15.84.7+ now. If you cannot, stop TeamViewer apps and services on affected hosts (vendor advice).\n- Hunt for unexpected TeamViewer sessions and child processes of TeamViewer services.\n\n## Why it matters\n- Remote-access tools are a ransomware favourite. Expect a PoC once details drop. Earlier TeamViewer advisory: [[CCCS-Advisories-2026-10-28-Chrome-156-Firefox-159-Juniper-Progress-Tanium-Veeam-WatchGuard-TeamViewer-Adobe-Roundup]].\n\n## Tags\n#cve #teamviewer #rce #unauthenticated #remote-access #critical #CVE-2026-125690",
    "sev": "Critical",
    "year": "2026",
    "kev": false,
@@ -5308,7 +5316,7 @@
   },
   "CVE-2026-109618": {
    "file": "Threat_Intel/CVEs/2026/Critical/PHP2Shell-CVE-2026-109618-109619-PHP-Core-Unauth-RCE-Exploited-2026-10.md",
-   "body": "# PHP2Shell \u2014 CVE-2026-109618 / CVE-2026-109619 PHP Core Unauthenticated RCE (Exploited, Public PoC)\n\n\u2705 **Verification:** Verified \u2014 30 independent sources\n\n> Source: [BleepingComputer](https://www.bleepingcomputer.com/news/security/amazon-says-php2shell-exploitation-began-4-days-before-patches/) \u2014 2026-10-22T13:09Z\n> Source: [Tenable](https://www.tenable.com/blog/php2shell-vulnerability-threat-actor-response) \u2014 2026-10-22T22:04Z\n> Source: [UpGuard](https://www.upguard.com/blog/php2shell-a-clear-explanation-and-response-framework) \u2014 2026-10-22T12:58Z\n> Source: [Imperva](https://www.imperva.com/blog/php2shell-early-attack-activity-through-impervas-lens/) \u2014 2026-10-22T16:30Z\n> Source: [Talos Threat Source](https://blog.talosintelligence.com/i-had-plans-for-that-second/) \u2014 2026-10-22T18:04Z\n> Source: [Schneier on Security](https://www.schneier.com/blog/archives/2026/10/new-serious-php-vulnerabilities-released-and-patched.html) \u2014 2026-10-22T13:26Z\n> Source: [Salt Security](https://salt.security/blog/bridging-the-patch-gap-stopping-php2shell-and-zero-days-before-waf-signatures-exist) \u2014 2026-10-23T01:00Z\n> Source: [The Last Watchdog (Gcore)](https://www.lastwatchdog.com/news-alert-gcore-extends-free-web-protection-to-government-agencies-after-widespread-php-exploits/) \u2014 2026-10-22T14:27Z\n> Source: [tl;dr sec #351](https://tldrsec.com/p/tldr-sec-351) \u2014 2026-10-22T14:30Z\n> Source: X [@IntCyberDigest](https://x.com/IntCyberDigest/status/2113435737769304239), [@swagitda_](https://x.com/swagitda_/status/2113451104994488560), [@shodanhq](https://x.com/shodanhq/status/2113423420444586279), [@ProbiusOfficial](https://x.com/ProbiusOfficial/status/2113530056438129041), [@MalwareTechBlog](https://x.com/MalwareTechBlog/status/2113463738833744047), [@0x534c](https://x.com/0x534c/status/2113161833683280284)\n\n**Type:** CVE / pre-auth RCE | **Severity:** Critical (CVSS v4 9.2; an early 10.0 figure is considered inflated) | **Date:** 2026-10-20 disclosure, 2026-10-21 patches | **Tags:** #cve #php #rce #exploited #poc #php2shell\n\n## Summary\n- **CVE-2026-109618** (\"OOM Corruption\") and **CVE-2026-109619** (\"Stale Global State\" / use-after-free) \u2014 stale internal state left after PHP aborts a request on out-of-memory. Chaining both is more reliable than either alone.\n- Unauthenticated RCE from a single HTTP request. Confirmed path through **session upload progress (on by default)**. Highest risk: **Apache mod_php with defaults** (exploit runs before app code). Also confirmed on PHP-FPM via application code paths.\n- Reaches every PHP app stack: WordPress, Drupal, Magento, Shopware, WooCommerce.\n- **Fixed:** PHP **8.5.12 / 8.4.27 / 8.3.36 / 8.2.35**. 7.4/8.0/8.1 get minimal source patches only; <7.4 unpatched. (Tenable and Talos state 8.1-and-older get no patch \u2014 sources conflict; check php.net.)\n\n## Exploitation\n- **Pre-disclosure exploitation:** Amazon MadPot honeypots logged an attempt on **2026-10-17** from an anonymization network, four days before patches. Tenable: from an Australian-geolocated IP; exploit code circulated privately before the embargo lifted.\n- **Public PoC** released (Sophos, 10-21); a \"stable\" exploit repo shared on X (@ProbiusOfficial). Marcus Hutchins: RCE needs memory addresses normally protected by ASLR; skeptical of claims of \"easy\" weaponization.\n- **Scale:** Imperva saw ~482k malicious requests against ~22k sites in 103 countries in the first 24h. Cloudflare reports payload changes to evade WAF rules. Fastly (Kelly Shortridge) posted day-2 activity data.\n- **Impact:** European public-sector sites taken offline (France: Ameli, CAF, impots, URSSAF pulled precautionarily); Gcore offering free WAAP to governments.\n- **Criminal ecosystem:** DarkForums, PwnForums, BreachForums and Dread went offline or locked down to protect their own PHP infra; some moved to Telegram. Tenable expects IABs and ransomware affiliates to adopt.\n- Discovery and exploit chain credited to frontier AI models.\n\n## Detection\n- Snort SIDs **67359, 67360** (Talos).\n- Hunt logs for repeated early warnings and **\"Maximum execution time exceeded\"** messages; worker crashes.\n- KQL hunting query for MDE shared by Steven Lim (@0x534c).\n- SANS ISC raised InfoCON to yellow (10-21).\n\n## Action\n1. Patch to the fixed versions; **rebuild container images** (base images bake in old PHP).\n2. Prioritise mod_php deployments and internet-facing apps (Shodan trend: trends.shodan.io cpe:php).\n3. Interim php.ini / FPM pool / php_admin_value hardening reduces but does not remove exposure. WAF rules are being evaded.\n4. Avoid the remirepo RPM repository, which lagged on release day.\n\n## Bug bounty angle\n- Any in-scope PHP target that has not patched is a pre-auth RCE; check version disclosure (X-Powered-By, phpinfo, error pages) and report as critical \u2014 do not exploit beyond a safe version fingerprint.\n\n## Tags\n #php2shell #verified\n\n## Update 2026-10-24 (sweep) \u2014 Day 3: Mirai joins, ASLR bypass, appliances exposed, follow-on CVE\n> Source: [SecurityWeek](https://www.securityweek.com/mirai-botnet-operators-join-php2shell-attacks-as-aslr-bypass-exploits-emerge/) \u2014 2026-10-23T12:45Z\n> Source: [SANS ISC \u2014 (Reliable)? php2shell exploitability](https://isc.sans.edu/diary/rss/33452) \u2014 2026-10-23T20:04Z\n> Source: [SANS ISC \u2014 PHP Vulnerability Wrap-Up](https://isc.sans.edu/diary/rss/33450) \u2014 2026-10-23T13:43Z\n> Source: [CCCS AL26-026 Update 1](https://cyber.gc.ca/en/alerts-advisories/al26-026-critical-vulnerabilities-impacting-php-cve-2026-109618-cve-2026-109619) \u2014 2026-10-23T16:15Z\n> Source: [McAfee](https://www.mcafee.com/blogs/internet-security/php2shell-php-vulnerability/) \u2014 2026-10-23T20:18Z\n> Source: X @IntCyberDigest (2113602587404714160), @DarkWebInformer (2113654367324713466) \u2014 2026-10-23\n\n- **Appliances:** **Palo Alto PAN-OS** confirmed affected \u2014 management web interface (HTTPS UI and XML API). Kevin Beaumont: **PAN-OS firewall VMs and Citrix NetScaler run without ASLR**, which makes PHP2Shell far easier to exploit via internet-facing management interfaces; **no patch yet** from either (Citrix promises one). \u2192 Lock management interfaces to admin networks now.\n- **Botnets:** Sophos blocked attempts to drop **\"Potassium\"** (Mirai-derived, early-2026 strain; download+DDoS). Arctic Wolf tied two Potassium binaries to PHP2Shell payload servers; Hunt.io attributes traffic to a Mirai-style botnet active since May 2026.\n- **ASLR bypass:** **VulnCheck** has a CVE-2026-109618 exploit using a memory leak to RCE on x86-64 **with ASLR on and display_errors off** (production config) \u2014 commercial (IAI customers) only.\n- **Attacker kit:** SOCRadar/Hunt.io open directory: \"one-click\" chain targeting **PHP 8.4.26 on Apache mod_php** + config-check scripts; ~20 sites fingerprinted, 11 probed, none exploitable; 10 rounds vs 123 servers, none exploited.\n- **Reality check:** Sansec walked back mass-exploitation forecast (public exploits fail on default settings); Wordfence: attacks continue, no known compromises; SANS ISC dropped **InfoCON back to Green**.\n- **Exposure stats (Qualys):** ~199k instances patched within 12h; **~110M (71%) run EoL PHP 5.4\u20138.1**; ~44M supported-branch hosts still unpatched. CISA had **not** added to KEV as of 10-23. UK gov: 32 services down, 4 partial (precautionary).\n- **Follow-on:** **CVE-2026-115560** \u2014 new unpatched session-handling RCE, same mitigation (`session.upload_progress.enabled=0`). See [[CVE-2026-115560-PHP-Session-Serialize-Handler-Upload-Progress-Unpatched-RCE-2026-10]].\n\n## Update 2026-10-25 (sweep) \u2014 Palo Alto confirms PAN-OS impact\n> Source: X @The_Cyber_News (2113967491722403964) \u2014 2026-10-24T12:15Z\n- Palo Alto Networks confirmed both PHP RCEs affect **PAN-OS and multiple network products**, and previously impacted two PANW cloud services (now remediated). Ties to the 10-23 reports of the PAN-OS management interface being reachable and lacking ASLR \u2014 keep management interfaces off the internet and track PANW advisories for fixed builds.\n\n\n## Update 2026-10-27 (sweep) \u2014 Confirmed in-the-wild exploitation, CISA KEV, OT vendors, bypass CVE\n> Source: [BleepingComputer](https://www.bleepingcomputer.com/news/security/php2shell-security-flaws-now-sucessfully-exploited-in-the-wild/) \u2014 2026-10-26\n> Source: [SecurityWeek](https://www.securityweek.com/php2shell-exploitation-moves-from-probes-to-working-shells/) \u2014 2026-10-26\n> Source: [The Hacker News](https://thehackernews.com/2026/10/cisa-confirms-active-exploitation-of.html) \u2014 2026-10-27\n> Source: [The Hacker News](https://thehackernews.com/2026/10/php2shell-exploitation-hits-government.html) \u2014 2026-10-25\n> Source: [SecurityWeek](https://www.securityweek.com/industrial-vendors-check-products-for-php2shell-vulnerabilities/) \u2014 2026-10-26\n> Source: [Snyk](https://snyk.io/blog/php-patches-critical-unauthenticated-rces/) \u2014 2026-10-26\n> Source: [Qualys](https://blog.qualys.com/product-tech/2026/10/25/cant-patch-php2shell-yet-build-a-stopgap-with-the-controls-you-own) \u2014 2026-10-26\n> Source: [Tenable](https://www.tenable.com/blog/discover-and-remediate-php2shell-exposure-with-tenable) \u2014 2026-10-26\n> Source: [Industrial Cyber](https://industrialcyber.co/vulnerabilities/critical-php-vulnerabilities-raise-worldwide-concerns-as-government-websites-go-offline-researchers-report-ai-assisted-attacks/) \u2014 2026-10-26\n\n- **Exploitation confirmed:** honeypots caught **35 working shells from 2 IPs on 2026-10-24** (SecurityWeek); earlier attempts tried to drop Mirai variant **\"Potassium\"**. **CISA added CVE-2026-109618 and CVE-2026-109619 to KEV** (CVSS v4 9.2 each).\n- **Bypass:** **CVE-2026-115560** (reserved) \u2014 partial bypass of -109619 when `session.serialize_handler` is switched to `php` at runtime with upload progress enabled. Keep `session.upload_progress.enabled=0` even after patching (Snyk).\n- **Patch uptake:** Qualys saw only ~0.13% of version-identified PHP installs patched in the first 12h; stopgap = `session.upload_progress.enabled=0` + WAF/IPS + EDR (PHP worker spawning shells).\n- **OT/ICS:** Siemens, Schneider Electric, ABB confirm some products affected.\n- **Attribution noise:** global scanning suspected North Korean; Unit 42 **retracted** its claim that a European government agency was breached (it was a vulnerable PHP app). Separately Unit 42 reported an agentic-AI-assisted intrusion (hashes + MFA secrets in <2h, NTLM relay attempt).\n- **Detection content:** CISA SIGMA rule; Tenable VM plugin 369483, WAS plugin 115719.\n- Fixed: PHP 8.5.12 / 8.4.27 / 8.3.36 / 8.2.35. 8.1 and older: no upstream fix.\n\n## Update 2026-10-28 \u2014 Wiz exploitation analysis + IOCs; CCCS AL26-026 Update 2\n> Source: [Wiz](https://www.wiz.io/blog/php2shell-exploitation-so-far) \u2014 2026-10-27 13:21 UTC\n> Source: [CCCS AL26-026 Update 2](https://cyber.gc.ca/en/alerts-advisories/al26-026-critical-vulnerabilities-impacting-php-cve-2026-109618-cve-2026-109619) \u2014 2026-10-27 17:20 UTC\n> Source: [CCCS AV26-1070 Update 1](https://cyber.gc.ca/en/alerts-advisories/php-security-advisory-av26-1070) \u2014 2026-10-27 13:16 UTC\n- **Wiz:** no public PoC achieves general end-to-end exploitation; no successful exploitation in Wiz telemetry. Adel Karimi's honeypots *were* exploited \u2014 but ran single-worker Apache **mod_php**.\n- Exploit kit **9bie/php2shell-bypass-aslr-exp**:\n  - Legacy chain: 1,005-part multipart (~12 MB, Content-Length 12,655,437) \u2014 rejected by default 8 MB `post_max_size`.\n  - Current chain (`pure/mk_a1.py`, `pure/mk_leak_b.py`): worker pinning with up to **399 stalled connections** (declare 1,048,576 bytes, send 1); Stage A1 chunked multipart ~1,060,211 bytes, 974 parts, null-byte PHPSESSID, 860 empty file parts with deeply nested array names \u2192 HTTP 500 \"Allowed memory size of 67108864 bytes exhausted ... in Unknown on line 0\"; Stage B1 leak (`PHPSESSID=a`, `PHP_SESSION_UPLOAD_PROGRESS=k0`) failed in every captured run.\n  - Leak layout calibrated for `php:8.4.26-apache` with 128 MB memory_limit \u2014 blockers: post_max_size, build/memory_limit differences, unreliable worker pinning over the internet.\n- Separate **\"PHP2Shell-branded\" Go tool** (not the CVEs): Go port of WoYinDao \"Chain A\" \u2014 session poisoning via upload-progress with `system($_GET[\"c\"])`, then `GET /lfi_sink.php?c=id&f=/tmp/sess_...` \u2014 needs an existing LFI.\n- Exposure trend: ~67% fewer daily exposed vulnerable machines; PHP \u22647.3 share 8.3% \u2192 5.7%; ~47.9% fewer affected orgs; <53% of initially affected orgs still vulnerable after one week.\n- **IOCs (Wiz):** IPs `85.11.187[.]35`, `172.206.2[.]199`, `3.37.227[.]134`, `103.151.172[.]95`, `178.249.214[.]6` (VPN), `31.56.197[.]72` (C2/payload), `135.136.19[.]197` (VPN), `15.204.59[.]70`, `162.35.99[.]94`. Strings: UA `Go-http-client/1.1`; boundary `----php2shell-golang`; marker `PHP2SHELL_XBu4Je`; boundaries `SSSSSSSSSSSSSSSSS` (legacy), `CCCCCCCCCC` (A1).\n- **Detection ideas:** many long-lived slow POSTs from one IP; multipart bodies with ~974\u20131,005 parts / nested array field names; 500s with \"Allowed memory size ... in Unknown on line 0\"; `PHP_SESSION_UPLOAD_PROGRESS` with tiny PHPSESSID values.\n- **CCCS:** AL26-026 Update 2 \u2014 CVE-2026-109618/109619 reportedly exploited, added to KEV Oct 26; Update 1 \u2014 **CVE-2026-115560 not fixed** by the Oct 21 releases (mitigate with `session.upload_progress.enabled=0`). AV26-1070 Update 1 mirrors the KEV addition (affected: 8.5.x<8.5.12, 8.4.x<8.4.27, 8.3.x<8.3.36, 8.2.x<8.2.35).\n\n\n## Update 2026-10-29 (sweep) \u2014 CISA: commands executed on servers; InfraTrust appliance exposure; 'no Log4Shell' counterview\n> Source: [Clubic](https://www.clubic.com/actualite-636448-php2shell-des-pirates-ont-reussi-a-exploiter-les-failles-critiques-de-php-la-cisa-confirme-la-menace.html) \u2014 2026-10-28T15:17Z\n> Source: [BleepingComputer](https://www.bleepingcomputer.com/news/security/infratrust-report-warns-of-exploited-flaws-in-critical-network-infrastructure/) \u2014 2026-10-28T14:00Z\n> Source: [The Last Watchdog](https://www.lastwatchdog.com/shared-intel-qa-php2shell-is-no-log4shell-its-danger-has-not-yet-matched-the-alarm/) \u2014 2026-10-28T10:18Z\n> Source: [ESET WeLiveSecurity](https://www.welivesecurity.com/en/business-security/lessons-cybersecurity-black-week/) \u2014 2026-10-28T10:33Z\n- **CISA:** exploitation has moved from attempts to **commands actually executed** on several vulnerable servers. PHP \u22648.1 unpatched upstream; French public sites taken offline as a precaution (Clubic).\n- **InfraTrust report:** PHP2Shell exposes **web management interfaces of firewalls, VPNs, ADCs and other appliances** running embedded PHP \u2014 check vendor advisories for appliances, not just web servers.\n- **Counterview (Last Watchdog Q&A):** Calif + Wiz researchers built a working exploit in ~1 week using OpenAI/Google models; Amazon saw an attempt 4 days pre-disclosure \u2014 but real-world impact has not matched the Log4Shell-level alarm (consistent with Wiz's 10-27 telemetry).\n- ESET \"Black Week\" recap ties PHP2Shell, leaked Linux kernel vuln reports and the poisoned **LiteLLM 1.107.0** PyPI release together.\n\n## Update 2026-10-31 (sweep) \u2014 Fragnesia Linux LPE chaining (CISA), confirmed breaches, PAN systems\n> Source: [BleepingComputer](https://www.bleepingcomputer.com/news/security/cisa-warns-of-fragnesia-linux-flaw-chained-in-php2shell-attacks/) \u2014 2026-10-29T13:59Z\n> Source: [The Record](https://therecord.media/php2shell-successful-exploitation-reports-emerge) \u2014 2026-10-29T20:01Z\n> Source: [Unit 42 Threat Brief (updated Oct 29)](https://unit42.paloaltonetworks.com/cve-2026-109618-cve-2026-109619/) \u2014 2026-10-29T18:00Z\n> Source: [Clubic](https://www.clubic.com/actualite-636748-php2shell-en-combinant-les-failles-php-a-une-faille-root-linux-des-pirates-infiltrent-un-reseau-lie-au-gouvernement-americain.html) \u2014 2026-10-30T09:57Z\n> Source: [Talos Threat Source newsletter](https://blog.talosintelligence.com/a-quiet-week-in-infosec/) \u2014 2026-10-29T18:00Z\n- **CISA** ordered federal agencies to patch **\"Fragnesia\"**, a high-severity **Linux kernel privilege escalation**, which attackers are **chaining with PHP2Shell** for root (CVE ID not in the feed summary).\n- The Record: one firm counted ~6 successful exploitations; another identified a **suspected Chinese campaign** breaching US \"government affiliated\" servers.\n- Clubic: attackers reportedly compromised **25 Palo Alto Networks systems**, **3** in a US-government-linked environment, via PHP2Shell + Linux root chain.\n- Unit 42 updated its threat brief on 2026-10-29.\n- **Action:** patching PHP alone does not undo post-exploitation; on any exposed host assume root possible \u2014 patch kernel (Fragnesia) and hunt for persistence.\n\n\n## Update 2026-11-04 (sweep) \u2014 Windows/macOS remediation scripts (Qualys)\n> Source: [Qualys Security Blog](https://blog.qualys.com/product-tech/2026/11/04/php2shell-windows-macos-car-upgrade-scripts) \u2014 2026-11-04T09:20Z\n- No OS-level patch exists for PHP on **Windows/macOS** \u2014 upgrade PHP within the installed minor series. Qualys CAR scripts: Windows verifies SHA256 + rollback; macOS via Homebrew; **EOL branches get a mitigation script only** \u2014 plan migration off EOL PHP.\n\n\n## Update 2026-11-06 (sweep) \u2014 PAN-OS chain + analyst view\n> Source: [tl;dr sec #353](https://tldrsec.com/p/tldr-sec-353) \u2014 2026-11-05T15:30Z\n> Source: [The Last Watchdog](https://www.lastwatchdog.com/shared-intel-qa-php2shell-shows-whats-scarce-trusted-evidence-not-just-more-findings/) \u2014 2026-11-04T10:29Z\n- Reported chain of **PHP2Shell + kernel LPE \u2192 root on ~25 PAN-OS firewalls** (US, Japan, Taiwan, South Korea).\n- Forrester Q&A: alarm has outpaced confirmed compromises; verified evidence is scarce; patch cycles too slow for AI-accelerated exploit dev.\n\n\n## Update 2026-11-10 (sweep) \u2014 Free detection scanner (Insignary); exposure stats\n> Source: [The Last Watchdog](https://www.lastwatchdog.com/news-alert-insignary-offers-free-scanner-to-help-companies-detect-php2shell-node2shell/) \u2014 2026-11-09T18:47Z\n> Source: [Qualys Blog](https://blog.qualys.com/qualys-insights/2026/11/09/the-expanding-attack-surface-demands-a-new-operating-model) \u2014 2026-11-09T13:45Z\n- Insignary released free **insignary-chk** (read-only, Linux x86_64 only) detecting PHP2Shell (CVE-2026-109618/-109619, CVSS v4 9.2) and Node2Shell (CVE-2026-111497). Fixed PHP: 8.5.12 / 8.4.27 / 8.3.36 / 8.2.35. Release states both are in CISA KEV.\n- Qualys TRU: **166M+ PHP installations** across 10,000+ customer environments, ~\u00be internet-facing. \u2192 [[Node2Shell-CVE-2026-111497-Nodejs-Bundled-Brotli-Decoder-RCE-2026-10]]\n\n\n## Update 2026-11-12 (sweep): Third-party (vendor) exposure guidance\n> Source: [UpGuard](https://www.upguard.com/blog/php2shell-third-party-exposure) \u2014 Thu, 12 Nov 2026 08:39 UTC\n- Vendor-risk angle: vendors also run PHP. Post covers finding which vendors are exposed and confirming patch status through scanning and a vendor questionnaire. No new technical detail.",
+   "body": "# PHP2Shell \u2014 CVE-2026-109618 / CVE-2026-109619 PHP Core Unauthenticated RCE (Exploited, Public PoC)\n\n\u2705 **Verification:** Verified \u2014 30 independent sources\n\n> Source: [BleepingComputer](https://www.bleepingcomputer.com/news/security/amazon-says-php2shell-exploitation-began-4-days-before-patches/) \u2014 2026-10-22T13:09Z\n> Source: [Tenable](https://www.tenable.com/blog/php2shell-vulnerability-threat-actor-response) \u2014 2026-10-22T22:04Z\n> Source: [UpGuard](https://www.upguard.com/blog/php2shell-a-clear-explanation-and-response-framework) \u2014 2026-10-22T12:58Z\n> Source: [Imperva](https://www.imperva.com/blog/php2shell-early-attack-activity-through-impervas-lens/) \u2014 2026-10-22T16:30Z\n> Source: [Talos Threat Source](https://blog.talosintelligence.com/i-had-plans-for-that-second/) \u2014 2026-10-22T18:04Z\n> Source: [Schneier on Security](https://www.schneier.com/blog/archives/2026/10/new-serious-php-vulnerabilities-released-and-patched.html) \u2014 2026-10-22T13:26Z\n> Source: [Salt Security](https://salt.security/blog/bridging-the-patch-gap-stopping-php2shell-and-zero-days-before-waf-signatures-exist) \u2014 2026-10-23T01:00Z\n> Source: [The Last Watchdog (Gcore)](https://www.lastwatchdog.com/news-alert-gcore-extends-free-web-protection-to-government-agencies-after-widespread-php-exploits/) \u2014 2026-10-22T14:27Z\n> Source: [tl;dr sec #351](https://tldrsec.com/p/tldr-sec-351) \u2014 2026-10-22T14:30Z\n> Source: X [@IntCyberDigest](https://x.com/IntCyberDigest/status/2113435737769304239), [@swagitda_](https://x.com/swagitda_/status/2113451104994488560), [@shodanhq](https://x.com/shodanhq/status/2113423420444586279), [@ProbiusOfficial](https://x.com/ProbiusOfficial/status/2113530056438129041), [@MalwareTechBlog](https://x.com/MalwareTechBlog/status/2113463738833744047), [@0x534c](https://x.com/0x534c/status/2113161833683280284)\n\n**Type:** CVE / pre-auth RCE | **Severity:** Critical (CVSS v4 9.2; an early 10.0 figure is considered inflated) | **Date:** 2026-10-20 disclosure, 2026-10-21 patches | **Tags:** #cve #php #rce #exploited #poc #php2shell\n\n## Summary\n- **CVE-2026-109618** (\"OOM Corruption\") and **CVE-2026-109619** (\"Stale Global State\" / use-after-free) \u2014 stale internal state left after PHP aborts a request on out-of-memory. Chaining both is more reliable than either alone.\n- Unauthenticated RCE from a single HTTP request. Confirmed path through **session upload progress (on by default)**. Highest risk: **Apache mod_php with defaults** (exploit runs before app code). Also confirmed on PHP-FPM via application code paths.\n- Reaches every PHP app stack: WordPress, Drupal, Magento, Shopware, WooCommerce.\n- **Fixed:** PHP **8.5.12 / 8.4.27 / 8.3.36 / 8.2.35**. 7.4/8.0/8.1 get minimal source patches only; <7.4 unpatched. (Tenable and Talos state 8.1-and-older get no patch \u2014 sources conflict; check php.net.)\n\n## Exploitation\n- **Pre-disclosure exploitation:** Amazon MadPot honeypots logged an attempt on **2026-10-17** from an anonymization network, four days before patches. Tenable: from an Australian-geolocated IP; exploit code circulated privately before the embargo lifted.\n- **Public PoC** released (Sophos, 10-21); a \"stable\" exploit repo shared on X (@ProbiusOfficial). Marcus Hutchins: RCE needs memory addresses normally protected by ASLR; skeptical of claims of \"easy\" weaponization.\n- **Scale:** Imperva saw ~482k malicious requests against ~22k sites in 103 countries in the first 24h. Cloudflare reports payload changes to evade WAF rules. Fastly (Kelly Shortridge) posted day-2 activity data.\n- **Impact:** European public-sector sites taken offline (France: Ameli, CAF, impots, URSSAF pulled precautionarily); Gcore offering free WAAP to governments.\n- **Criminal ecosystem:** DarkForums, PwnForums, BreachForums and Dread went offline or locked down to protect their own PHP infra; some moved to Telegram. Tenable expects IABs and ransomware affiliates to adopt.\n- Discovery and exploit chain credited to frontier AI models.\n\n## Detection\n- Snort SIDs **67359, 67360** (Talos).\n- Hunt logs for repeated early warnings and **\"Maximum execution time exceeded\"** messages; worker crashes.\n- KQL hunting query for MDE shared by Steven Lim (@0x534c).\n- SANS ISC raised InfoCON to yellow (10-21).\n\n## Action\n1. Patch to the fixed versions; **rebuild container images** (base images bake in old PHP).\n2. Prioritise mod_php deployments and internet-facing apps (Shodan trend: trends.shodan.io cpe:php).\n3. Interim php.ini / FPM pool / php_admin_value hardening reduces but does not remove exposure. WAF rules are being evaded.\n4. Avoid the remirepo RPM repository, which lagged on release day.\n\n## Bug bounty angle\n- Any in-scope PHP target that has not patched is a pre-auth RCE; check version disclosure (X-Powered-By, phpinfo, error pages) and report as critical \u2014 do not exploit beyond a safe version fingerprint.\n\n## Tags\n #php2shell #verified\n\n## Update 2026-10-24 (sweep) \u2014 Day 3: Mirai joins, ASLR bypass, appliances exposed, follow-on CVE\n> Source: [SecurityWeek](https://www.securityweek.com/mirai-botnet-operators-join-php2shell-attacks-as-aslr-bypass-exploits-emerge/) \u2014 2026-10-23T12:45Z\n> Source: [SANS ISC \u2014 (Reliable)? php2shell exploitability](https://isc.sans.edu/diary/rss/33452) \u2014 2026-10-23T20:04Z\n> Source: [SANS ISC \u2014 PHP Vulnerability Wrap-Up](https://isc.sans.edu/diary/rss/33450) \u2014 2026-10-23T13:43Z\n> Source: [CCCS AL26-026 Update 1](https://cyber.gc.ca/en/alerts-advisories/al26-026-critical-vulnerabilities-impacting-php-cve-2026-109618-cve-2026-109619) \u2014 2026-10-23T16:15Z\n> Source: [McAfee](https://www.mcafee.com/blogs/internet-security/php2shell-php-vulnerability/) \u2014 2026-10-23T20:18Z\n> Source: X @IntCyberDigest (2113602587404714160), @DarkWebInformer (2113654367324713466) \u2014 2026-10-23\n\n- **Appliances:** **Palo Alto PAN-OS** confirmed affected \u2014 management web interface (HTTPS UI and XML API). Kevin Beaumont: **PAN-OS firewall VMs and Citrix NetScaler run without ASLR**, which makes PHP2Shell far easier to exploit via internet-facing management interfaces; **no patch yet** from either (Citrix promises one). \u2192 Lock management interfaces to admin networks now.\n- **Botnets:** Sophos blocked attempts to drop **\"Potassium\"** (Mirai-derived, early-2026 strain; download+DDoS). Arctic Wolf tied two Potassium binaries to PHP2Shell payload servers; Hunt.io attributes traffic to a Mirai-style botnet active since May 2026.\n- **ASLR bypass:** **VulnCheck** has a CVE-2026-109618 exploit using a memory leak to RCE on x86-64 **with ASLR on and display_errors off** (production config) \u2014 commercial (IAI customers) only.\n- **Attacker kit:** SOCRadar/Hunt.io open directory: \"one-click\" chain targeting **PHP 8.4.26 on Apache mod_php** + config-check scripts; ~20 sites fingerprinted, 11 probed, none exploitable; 10 rounds vs 123 servers, none exploited.\n- **Reality check:** Sansec walked back mass-exploitation forecast (public exploits fail on default settings); Wordfence: attacks continue, no known compromises; SANS ISC dropped **InfoCON back to Green**.\n- **Exposure stats (Qualys):** ~199k instances patched within 12h; **~110M (71%) run EoL PHP 5.4\u20138.1**; ~44M supported-branch hosts still unpatched. CISA had **not** added to KEV as of 10-23. UK gov: 32 services down, 4 partial (precautionary).\n- **Follow-on:** **CVE-2026-115560** \u2014 new unpatched session-handling RCE, same mitigation (`session.upload_progress.enabled=0`). See [[CVE-2026-115560-PHP-Session-Serialize-Handler-Upload-Progress-Unpatched-RCE-2026-10]].\n\n## Update 2026-10-25 (sweep) \u2014 Palo Alto confirms PAN-OS impact\n> Source: X @The_Cyber_News (2113967491722403964) \u2014 2026-10-24T12:15Z\n- Palo Alto Networks confirmed both PHP RCEs affect **PAN-OS and multiple network products**, and previously impacted two PANW cloud services (now remediated). Ties to the 10-23 reports of the PAN-OS management interface being reachable and lacking ASLR \u2014 keep management interfaces off the internet and track PANW advisories for fixed builds.\n\n\n## Update 2026-10-27 (sweep) \u2014 Confirmed in-the-wild exploitation, CISA KEV, OT vendors, bypass CVE\n> Source: [BleepingComputer](https://www.bleepingcomputer.com/news/security/php2shell-security-flaws-now-sucessfully-exploited-in-the-wild/) \u2014 2026-10-26\n> Source: [SecurityWeek](https://www.securityweek.com/php2shell-exploitation-moves-from-probes-to-working-shells/) \u2014 2026-10-26\n> Source: [The Hacker News](https://thehackernews.com/2026/10/cisa-confirms-active-exploitation-of.html) \u2014 2026-10-27\n> Source: [The Hacker News](https://thehackernews.com/2026/10/php2shell-exploitation-hits-government.html) \u2014 2026-10-25\n> Source: [SecurityWeek](https://www.securityweek.com/industrial-vendors-check-products-for-php2shell-vulnerabilities/) \u2014 2026-10-26\n> Source: [Snyk](https://snyk.io/blog/php-patches-critical-unauthenticated-rces/) \u2014 2026-10-26\n> Source: [Qualys](https://blog.qualys.com/product-tech/2026/10/25/cant-patch-php2shell-yet-build-a-stopgap-with-the-controls-you-own) \u2014 2026-10-26\n> Source: [Tenable](https://www.tenable.com/blog/discover-and-remediate-php2shell-exposure-with-tenable) \u2014 2026-10-26\n> Source: [Industrial Cyber](https://industrialcyber.co/vulnerabilities/critical-php-vulnerabilities-raise-worldwide-concerns-as-government-websites-go-offline-researchers-report-ai-assisted-attacks/) \u2014 2026-10-26\n\n- **Exploitation confirmed:** honeypots caught **35 working shells from 2 IPs on 2026-10-24** (SecurityWeek); earlier attempts tried to drop Mirai variant **\"Potassium\"**. **CISA added CVE-2026-109618 and CVE-2026-109619 to KEV** (CVSS v4 9.2 each).\n- **Bypass:** **CVE-2026-115560** (reserved) \u2014 partial bypass of -109619 when `session.serialize_handler` is switched to `php` at runtime with upload progress enabled. Keep `session.upload_progress.enabled=0` even after patching (Snyk).\n- **Patch uptake:** Qualys saw only ~0.13% of version-identified PHP installs patched in the first 12h; stopgap = `session.upload_progress.enabled=0` + WAF/IPS + EDR (PHP worker spawning shells).\n- **OT/ICS:** Siemens, Schneider Electric, ABB confirm some products affected.\n- **Attribution noise:** global scanning suspected North Korean; Unit 42 **retracted** its claim that a European government agency was breached (it was a vulnerable PHP app). Separately Unit 42 reported an agentic-AI-assisted intrusion (hashes + MFA secrets in <2h, NTLM relay attempt).\n- **Detection content:** CISA SIGMA rule; Tenable VM plugin 369483, WAS plugin 115719.\n- Fixed: PHP 8.5.12 / 8.4.27 / 8.3.36 / 8.2.35. 8.1 and older: no upstream fix.\n\n## Update 2026-10-28 \u2014 Wiz exploitation analysis + IOCs; CCCS AL26-026 Update 2\n> Source: [Wiz](https://www.wiz.io/blog/php2shell-exploitation-so-far) \u2014 2026-10-27 13:21 UTC\n> Source: [CCCS AL26-026 Update 2](https://cyber.gc.ca/en/alerts-advisories/al26-026-critical-vulnerabilities-impacting-php-cve-2026-109618-cve-2026-109619) \u2014 2026-10-27 17:20 UTC\n> Source: [CCCS AV26-1070 Update 1](https://cyber.gc.ca/en/alerts-advisories/php-security-advisory-av26-1070) \u2014 2026-10-27 13:16 UTC\n- **Wiz:** no public PoC achieves general end-to-end exploitation; no successful exploitation in Wiz telemetry. Adel Karimi's honeypots *were* exploited \u2014 but ran single-worker Apache **mod_php**.\n- Exploit kit **9bie/php2shell-bypass-aslr-exp**:\n  - Legacy chain: 1,005-part multipart (~12 MB, Content-Length 12,655,437) \u2014 rejected by default 8 MB `post_max_size`.\n  - Current chain (`pure/mk_a1.py`, `pure/mk_leak_b.py`): worker pinning with up to **399 stalled connections** (declare 1,048,576 bytes, send 1); Stage A1 chunked multipart ~1,060,211 bytes, 974 parts, null-byte PHPSESSID, 860 empty file parts with deeply nested array names \u2192 HTTP 500 \"Allowed memory size of 67108864 bytes exhausted ... in Unknown on line 0\"; Stage B1 leak (`PHPSESSID=a`, `PHP_SESSION_UPLOAD_PROGRESS=k0`) failed in every captured run.\n  - Leak layout calibrated for `php:8.4.26-apache` with 128 MB memory_limit \u2014 blockers: post_max_size, build/memory_limit differences, unreliable worker pinning over the internet.\n- Separate **\"PHP2Shell-branded\" Go tool** (not the CVEs): Go port of WoYinDao \"Chain A\" \u2014 session poisoning via upload-progress with `system($_GET[\"c\"])`, then `GET /lfi_sink.php?c=id&f=/tmp/sess_...` \u2014 needs an existing LFI.\n- Exposure trend: ~67% fewer daily exposed vulnerable machines; PHP \u22647.3 share 8.3% \u2192 5.7%; ~47.9% fewer affected orgs; <53% of initially affected orgs still vulnerable after one week.\n- **IOCs (Wiz):** IPs `85.11.187[.]35`, `172.206.2[.]199`, `3.37.227[.]134`, `103.151.172[.]95`, `178.249.214[.]6` (VPN), `31.56.197[.]72` (C2/payload), `135.136.19[.]197` (VPN), `15.204.59[.]70`, `162.35.99[.]94`. Strings: UA `Go-http-client/1.1`; boundary `----php2shell-golang`; marker `PHP2SHELL_XBu4Je`; boundaries `SSSSSSSSSSSSSSSSS` (legacy), `CCCCCCCCCC` (A1).\n- **Detection ideas:** many long-lived slow POSTs from one IP; multipart bodies with ~974\u20131,005 parts / nested array field names; 500s with \"Allowed memory size ... in Unknown on line 0\"; `PHP_SESSION_UPLOAD_PROGRESS` with tiny PHPSESSID values.\n- **CCCS:** AL26-026 Update 2 \u2014 CVE-2026-109618/109619 reportedly exploited, added to KEV Oct 26; Update 1 \u2014 **CVE-2026-115560 not fixed** by the Oct 21 releases (mitigate with `session.upload_progress.enabled=0`). AV26-1070 Update 1 mirrors the KEV addition (affected: 8.5.x<8.5.12, 8.4.x<8.4.27, 8.3.x<8.3.36, 8.2.x<8.2.35).\n\n\n## Update 2026-10-29 (sweep) \u2014 CISA: commands executed on servers; InfraTrust appliance exposure; 'no Log4Shell' counterview\n> Source: [Clubic](https://www.clubic.com/actualite-636448-php2shell-des-pirates-ont-reussi-a-exploiter-les-failles-critiques-de-php-la-cisa-confirme-la-menace.html) \u2014 2026-10-28T15:17Z\n> Source: [BleepingComputer](https://www.bleepingcomputer.com/news/security/infratrust-report-warns-of-exploited-flaws-in-critical-network-infrastructure/) \u2014 2026-10-28T14:00Z\n> Source: [The Last Watchdog](https://www.lastwatchdog.com/shared-intel-qa-php2shell-is-no-log4shell-its-danger-has-not-yet-matched-the-alarm/) \u2014 2026-10-28T10:18Z\n> Source: [ESET WeLiveSecurity](https://www.welivesecurity.com/en/business-security/lessons-cybersecurity-black-week/) \u2014 2026-10-28T10:33Z\n- **CISA:** exploitation has moved from attempts to **commands actually executed** on several vulnerable servers. PHP \u22648.1 unpatched upstream; French public sites taken offline as a precaution (Clubic).\n- **InfraTrust report:** PHP2Shell exposes **web management interfaces of firewalls, VPNs, ADCs and other appliances** running embedded PHP \u2014 check vendor advisories for appliances, not just web servers.\n- **Counterview (Last Watchdog Q&A):** Calif + Wiz researchers built a working exploit in ~1 week using OpenAI/Google models; Amazon saw an attempt 4 days pre-disclosure \u2014 but real-world impact has not matched the Log4Shell-level alarm (consistent with Wiz's 10-27 telemetry).\n- ESET \"Black Week\" recap ties PHP2Shell, leaked Linux kernel vuln reports and the poisoned **LiteLLM 1.107.0** PyPI release together.\n\n## Update 2026-10-31 (sweep) \u2014 Fragnesia Linux LPE chaining (CISA), confirmed breaches, PAN systems\n> Source: [BleepingComputer](https://www.bleepingcomputer.com/news/security/cisa-warns-of-fragnesia-linux-flaw-chained-in-php2shell-attacks/) \u2014 2026-10-29T13:59Z\n> Source: [The Record](https://therecord.media/php2shell-successful-exploitation-reports-emerge) \u2014 2026-10-29T20:01Z\n> Source: [Unit 42 Threat Brief (updated Oct 29)](https://unit42.paloaltonetworks.com/cve-2026-109618-cve-2026-109619/) \u2014 2026-10-29T18:00Z\n> Source: [Clubic](https://www.clubic.com/actualite-636748-php2shell-en-combinant-les-failles-php-a-une-faille-root-linux-des-pirates-infiltrent-un-reseau-lie-au-gouvernement-americain.html) \u2014 2026-10-30T09:57Z\n> Source: [Talos Threat Source newsletter](https://blog.talosintelligence.com/a-quiet-week-in-infosec/) \u2014 2026-10-29T18:00Z\n- **CISA** ordered federal agencies to patch **\"Fragnesia\"**, a high-severity **Linux kernel privilege escalation**, which attackers are **chaining with PHP2Shell** for root (CVE ID not in the feed summary).\n- The Record: one firm counted ~6 successful exploitations; another identified a **suspected Chinese campaign** breaching US \"government affiliated\" servers.\n- Clubic: attackers reportedly compromised **25 Palo Alto Networks systems**, **3** in a US-government-linked environment, via PHP2Shell + Linux root chain.\n- Unit 42 updated its threat brief on 2026-10-29.\n- **Action:** patching PHP alone does not undo post-exploitation; on any exposed host assume root possible \u2014 patch kernel (Fragnesia) and hunt for persistence.\n\n\n## Update 2026-11-04 (sweep) \u2014 Windows/macOS remediation scripts (Qualys)\n> Source: [Qualys Security Blog](https://blog.qualys.com/product-tech/2026/11/04/php2shell-windows-macos-car-upgrade-scripts) \u2014 2026-11-04T09:20Z\n- No OS-level patch exists for PHP on **Windows/macOS** \u2014 upgrade PHP within the installed minor series. Qualys CAR scripts: Windows verifies SHA256 + rollback; macOS via Homebrew; **EOL branches get a mitigation script only** \u2014 plan migration off EOL PHP.\n\n\n## Update 2026-11-06 (sweep) \u2014 PAN-OS chain + analyst view\n> Source: [tl;dr sec #353](https://tldrsec.com/p/tldr-sec-353) \u2014 2026-11-05T15:30Z\n> Source: [The Last Watchdog](https://www.lastwatchdog.com/shared-intel-qa-php2shell-shows-whats-scarce-trusted-evidence-not-just-more-findings/) \u2014 2026-11-04T10:29Z\n- Reported chain of **PHP2Shell + kernel LPE \u2192 root on ~25 PAN-OS firewalls** (US, Japan, Taiwan, South Korea).\n- Forrester Q&A: alarm has outpaced confirmed compromises; verified evidence is scarce; patch cycles too slow for AI-accelerated exploit dev.\n\n\n## Update 2026-11-10 (sweep) \u2014 Free detection scanner (Insignary); exposure stats\n> Source: [The Last Watchdog](https://www.lastwatchdog.com/news-alert-insignary-offers-free-scanner-to-help-companies-detect-php2shell-node2shell/) \u2014 2026-11-09T18:47Z\n> Source: [Qualys Blog](https://blog.qualys.com/qualys-insights/2026/11/09/the-expanding-attack-surface-demands-a-new-operating-model) \u2014 2026-11-09T13:45Z\n- Insignary released free **insignary-chk** (read-only, Linux x86_64 only) detecting PHP2Shell (CVE-2026-109618/-109619, CVSS v4 9.2) and Node2Shell (CVE-2026-111497). Fixed PHP: 8.5.12 / 8.4.27 / 8.3.36 / 8.2.35. Release states both are in CISA KEV.\n- Qualys TRU: **166M+ PHP installations** across 10,000+ customer environments, ~\u00be internet-facing. \u2192 [[Node2Shell-CVE-2026-111497-Nodejs-Bundled-Brotli-Decoder-RCE-2026-10]]\n\n\n## Update 2026-11-12 (sweep): Third-party (vendor) exposure guidance\n> Source: [UpGuard](https://www.upguard.com/blog/php2shell-third-party-exposure) \u2014 Thu, 12 Nov 2026 08:39 UTC\n- Vendor-risk angle: vendors also run PHP. Post covers finding which vendors are exposed and confirming patch status through scanning and a vendor questionnaire. No new technical detail.\n\n\n## Update 2026-12-08 (sweep): Panorays vendor-exposure numbers\n> Source: [The Last Watchdog (Panorays press release)](https://www.lastwatchdog.com/news-alert-panorays-research-reveals-94-of-enterprises-still-have-vendors-exposed-to-php2shell/) \u2014 Mon, 07 Dec 2026 18:01 GMT\n- Vendor claim: 94% of enterprises analysed still have at least one directly contracted vendor exposed to PHP2Shell.\n- Exposed vendors fell 58% in a month (10,534 to 4,467). About 79% of still-exposed vendors run at least one end-of-life PHP version.\n- Restates: emergency PHP updates 2026-10-21, exploitation attempts four days before patches, a confirmed compromise of a European government entity, KEV add 2026-10-26.",
    "sev": "Critical",
    "year": "2026",
    "kev": true,
@@ -6237,6 +6245,14 @@
    "kev": false,
    "apts": []
   },
+  "CVE-2026-115666": {
+   "file": "Threat_Intel/CVEs/2026/Low/CVE-2026-115666.md",
+   "body": "# CVE-2026-115666\n\n> \u26a0\ufe0f **Auto-generated stub** \u2014 description below is from analyst knowledge and/or this vault's own context. **Verify against the authoritative sources linked at the bottom** before operational use.\n\n**Severity (assessed):** Low  \n**Year:** 2026\n\n## Summary\n2130227530854510831 | 2026-12-08 | @CVEnew | CVE-2026-115666 JP1/AJS3 stack overflow | -> Threat_Intel/CVEs/2026/Unrated/CVEnew-2026-12-08-Hitachi-JP1-SAP-Kyma-API-Gateway.md\n\n## Where it appears in this vault\n- `X_Intel/x-intel-tracker.md` \u2014 2130227530854510831 | 2026-12-08 | @CVEnew | CVE-2026-115666 JP1/AJS3 stack overflow | -> Threat_Intel/CVEs/2026/Unrated/CVEnew-2026-12-08-Hitachi-JP1-SAP-Kyma-API-Gateway.md\n\n## References (verify here)\n- NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-115666\n- CVE.org: https://www.cve.org/CVERecord?id=CVE-2026-115666\n- MITRE: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115666\n\n## Tags\n#cve #2026 #low #auto-stub",
+   "sev": "Low",
+   "year": "2026",
+   "kev": false,
+   "apts": []
+  },
   "CVE-2026-13293": {
    "file": "Threat_Intel/CVEs/2026/Low/CVE-2026-13293.md",
    "body": "# CVE-2026-13293\n\n\u2705 **Verification:** Verified \u2014 3 independent sources\n\n> \u26a0\ufe0f **Auto-generated stub** \u2014 description below is from analyst knowledge and/or this vault's own context. **Verify against the authoritative sources linked at the bottom** before operational use.\n\n**Severity (assessed):** Low  \n**Year:** 2026\n\n## Summary\n10. **Run `Dashboards/make_cve_notes.py` manually from Windows** \u2014 nine CVEs now lack auto-generated stubs across five sweeps: CVE-2026-5430, CVE-2026-87886, CVE-2026-91752, CVE-2026-13293, CVE-2026-19290, CVE-2026-56711, CVE-2026-73324, CVE-2026-85706, CVE-2026-0310.\n\n## Where it appears in this vault\n- `X_Intel/x-intel-2026-09-16.md` \u2014 10. **Run `Dashboards/make_cve_notes.py` manually from Windows** \u2014 nine CVEs now lack auto-generated stubs across five sweeps: CVE-2026-5430, CVE-2026-87886, CVE-2026-91752, CVE-2026-13293, CVE-2026-19290, CVE-2026-56711, CVE-2026-73324, CVE-2026-85706, CVE-2026-0310.\n- `X_Intel/x-intel-tracker.md` \u2014 AV26-925 Docker (Sandboxes <0.43.0) \u00b7 AV26-924 Mozilla (Firefox <156; ESR <115.41/140.16/153.3) \u00b7 AV26-923 GNU libextractor <1.15 (**CVE-2026-91752**, OLE2 stack overflow) \u00b7 AV26-922 IBM (Langflow OSS scanner-blocklist bypass; MQ **CVE-2026-13293** Java messaging RCE; Sterling File Gateway **CVE-2026-19290** improper access control) \u00b7 AV26-921 Cisco (**CVE-2026-76461**, KEV) \u00b7 AV26-920 Android Sept rollup \u00b7 AV26-919 Samsung SMR-SEP-2026 \u00b7 AV26-918 MongoDB (<7.0.43/8.0.32/8.3.11/9.0.1, SERVER-134063).\n- `X_Intel/x-intel-tracker.md` \u2014 Step 9 dashboard refresh did not run** (sandbox shell unavailable \u2014 Windows Plan9 mount failure, **fifth consecutive sweep**). **No CVE-coverage line this run.** Vault note files are current; generated dashboards and auto-created CVE stubs remain stale. `make_cve_notes.py` is **not** part of the Windows sync script, so the following newly-referenced CVEs still lack auto-generated stubs: **CVE-2026-5430**, **CVE-2026-87886**, **CVE-2026-91752**, **CVE-2026-13293**, **CVE-2026-19290** (this run), plus **CVE-2026-56711**, **CVE-2026-73324**, **CVE-2026-85706** and **CVE-2026-0310** carried over. **The shell has now been unavailable for five straight sweeps \u2014 this has stopped being a transient failure and should be treated as a standing defect.** Running `make_cve_notes.py` manually from Windows would clear the whole backlog.\n\n## References (verify here)\n- NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-13293\n- CVE.org: https://www.cve.org/CVERecord?id=CVE-2026-13293\n- MITRE: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-13293\n\n## Tags\n#cve #2026 #low #auto-stub #verified",
@@ -6661,6 +6677,22 @@
    "kev": false,
    "apts": []
   },
+  "CVE-2026-107482": {
+   "file": "Threat_Intel/CVEs/2026/Unrated/CVE-2026-107482.md",
+   "body": "# CVE-2026-107482\n\n> \u26a0\ufe0f **Auto-generated stub** \u2014 description below is from analyst knowledge and/or this vault's own context. **Verify against the authoritative sources linked at the bottom** before operational use.\n\n**Severity (assessed):** Unrated  \n**Year:** 2026\n\n## Summary\n2130212014035189939 | 2026-12-08 | @CVEnew | CVE-2026-107482 JP1/IM auth bypass | -> Threat_Intel/CVEs/2026/Unrated/CVEnew-2026-12-08-Hitachi-JP1-SAP-Kyma-API-Gateway.md\n\n## Where it appears in this vault\n- `X_Intel/x-intel-tracker.md` \u2014 2130212014035189939 | 2026-12-08 | @CVEnew | CVE-2026-107482 JP1/IM auth bypass | -> Threat_Intel/CVEs/2026/Unrated/CVEnew-2026-12-08-Hitachi-JP1-SAP-Kyma-API-Gateway.md\n\n## References (verify here)\n- NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-107482\n- CVE.org: https://www.cve.org/CVERecord?id=CVE-2026-107482\n- MITRE: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107482\n\n## Tags\n#cve #2026 #unrated #auto-stub",
+   "sev": "",
+   "year": "2026",
+   "kev": false,
+   "apts": []
+  },
+  "CVE-2026-107483": {
+   "file": "Threat_Intel/CVEs/2026/Unrated/CVE-2026-107483.md",
+   "body": "# CVE-2026-107483\n\n> \u26a0\ufe0f **Auto-generated stub** \u2014 description below is from analyst knowledge and/or this vault's own context. **Verify against the authoritative sources linked at the bottom** before operational use.\n\n**Severity (assessed):** Unrated  \n**Year:** 2026\n\n## Summary\n2130212011887714652 | 2026-12-08 | @CVEnew | CVE-2026-107483 JP1/IM incorrect authorization | -> Threat_Intel/CVEs/2026/Unrated/CVEnew-2026-12-08-Hitachi-JP1-SAP-Kyma-API-Gateway.md\n\n## Where it appears in this vault\n- `X_Intel/x-intel-tracker.md` \u2014 2130212011887714652 | 2026-12-08 | @CVEnew | CVE-2026-107483 JP1/IM incorrect authorization | -> Threat_Intel/CVEs/2026/Unrated/CVEnew-2026-12-08-Hitachi-JP1-SAP-Kyma-API-Gateway.md\n\n## References (verify here)\n- NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-107483\n- CVE.org: https://www.cve.org/CVERecord?id=CVE-2026-107483\n- MITRE: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107483\n\n## Tags\n#cve #2026 #unrated #auto-stub",
+   "sev": "",
+   "year": "2026",
+   "kev": false,
+   "apts": []
+  },
   "CVE-2026-107656": {
    "file": "Threat_Intel/CVEs/2026/Unrated/CVE-2026-107656.md",
    "body": "# CVE-2026-107656\n\n\u2705 **Verification:** Verified \u2014 3 independent sources\n\n> \u26a0\ufe0f **Auto-generated stub** \u2014 description below is from analyst knowledge and/or this vault's own context. **Verify against the authoritative sources linked at the bottom** before operational use.\n\n**Severity (assessed):** Unrated  \n**Year:** 2026\n\n## Summary\nNo local description captured yet. See references below.\n\n## Where it appears in this vault\n- _(referenced in vault; see search)_\n\n## References (verify here)\n- NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-107656\n- CVE.org: https://www.cve.org/CVERecord?id=CVE-2026-107656\n- MITRE: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107656\n\n## Tags\n#cve #2026 #unrated #auto-stub #verified",
@@ -6853,6 +6885,22 @@
    "kev": false,
    "apts": []
   },
+  "CVE-2026-115667": {
+   "file": "Threat_Intel/CVEs/2026/Unrated/CVE-2026-115667.md",
+   "body": "# CVE-2026-115667\n\n> \u26a0\ufe0f **Auto-generated stub** \u2014 description below is from analyst knowledge and/or this vault's own context. **Verify against the authoritative sources linked at the bottom** before operational use.\n\n**Severity (assessed):** Unrated  \n**Year:** 2026\n\n## Summary\n2130227528677589371 | 2026-12-08 | @CVEnew | CVE-2026-115667 JP1/AJS3 permissions | -> Threat_Intel/CVEs/2026/Unrated/CVEnew-2026-12-08-Hitachi-JP1-SAP-Kyma-API-Gateway.md\n\n## Where it appears in this vault\n- `X_Intel/x-intel-tracker.md` \u2014 2130227528677589371 | 2026-12-08 | @CVEnew | CVE-2026-115667 JP1/AJS3 permissions | -> Threat_Intel/CVEs/2026/Unrated/CVEnew-2026-12-08-Hitachi-JP1-SAP-Kyma-API-Gateway.md\n\n## References (verify here)\n- NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-115667\n- CVE.org: https://www.cve.org/CVERecord?id=CVE-2026-115667\n- MITRE: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115667\n\n## Tags\n#cve #2026 #unrated #auto-stub",
+   "sev": "",
+   "year": "2026",
+   "kev": false,
+   "apts": []
+  },
+  "CVE-2026-115670": {
+   "file": "Threat_Intel/CVEs/2026/Unrated/CVE-2026-115670.md",
+   "body": "# CVE-2026-115670\n\n> \u26a0\ufe0f **Auto-generated stub** \u2014 description below is from analyst knowledge and/or this vault's own context. **Verify against the authoritative sources linked at the bottom** before operational use.\n\n**Severity (assessed):** Unrated  \n**Year:** 2026\n\n## Summary\n2130227526513402266 | 2026-12-08 | @CVEnew | CVE-2026-115670 JP1/AJS3 untrusted input | -> Threat_Intel/CVEs/2026/Unrated/CVEnew-2026-12-08-Hitachi-JP1-SAP-Kyma-API-Gateway.md\n\n## Where it appears in this vault\n- `X_Intel/x-intel-tracker.md` \u2014 2130227526513402266 | 2026-12-08 | @CVEnew | CVE-2026-115670 JP1/AJS3 untrusted input | -> Threat_Intel/CVEs/2026/Unrated/CVEnew-2026-12-08-Hitachi-JP1-SAP-Kyma-API-Gateway.md\n\n## References (verify here)\n- NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-115670\n- CVE.org: https://www.cve.org/CVERecord?id=CVE-2026-115670\n- MITRE: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115670\n\n## Tags\n#cve #2026 #unrated #auto-stub",
+   "sev": "",
+   "year": "2026",
+   "kev": false,
+   "apts": []
+  },
   "CVE-2026-116928": {
    "file": "Threat_Intel/CVEs/2026/Unrated/CVE-2026-116928.md",
    "body": "# CVE-2026-116928\n\n> \u26a0\ufe0f **Auto-generated stub** \u2014 description below is from analyst knowledge and/or this vault's own context. **Verify against the authoritative sources linked at the bottom** before operational use.\n\n**Severity (assessed):** Unrated  \n**Year:** 2026\n\n## Summary\nNo local description captured yet. See references below.\n\n## Where it appears in this vault\n- _(referenced in vault; see search)_\n\n## References (verify here)\n- NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-116928\n- CVE.org: https://www.cve.org/CVERecord?id=CVE-2026-116928\n- MITRE: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-116928\n\n## Tags\n#cve #2026 #unrated #auto-stub",
@@ -6944,6 +6992,14 @@
   "CVE-2026-120003": {
    "file": "Threat_Intel/CVEs/2026/Unrated/CVE-2026-120003.md",
    "body": "# CVE-2026-120003\n\n> \u26a0\ufe0f **Auto-generated stub** \u2014 description below is from analyst knowledge and/or this vault's own context. **Verify against the authoritative sources linked at the bottom** before operational use.\n\n**Severity (assessed):** Unrated  \n**Year:** 2026\n\n## Summary\nNo local description captured yet. See references below.\n\n## Where it appears in this vault\n- _(referenced in vault; see search)_\n\n## References (verify here)\n- NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-120003\n- CVE.org: https://www.cve.org/CVERecord?id=CVE-2026-120003\n- MITRE: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-120003\n\n## Tags\n#cve #2026 #unrated #auto-stub",
+   "sev": "",
+   "year": "2026",
+   "kev": false,
+   "apts": []
+  },
+  "CVE-2026-120164": {
+   "file": "Threat_Intel/CVEs/2026/Unrated/CVE-2026-120164.md",
+   "body": "# CVE-2026-120164\n\n> \u26a0\ufe0f **Auto-generated stub** \u2014 description below is from analyst knowledge and/or this vault's own context. **Verify against the authoritative sources linked at the bottom** before operational use.\n\n**Severity (assessed):** Unrated  \n**Year:** 2026\n\n## Summary\n2130212009736106193 | 2026-12-08 | @CVEnew | CVE-2026-120164 SAP Kyma API Gateway authz | -> Threat_Intel/CVEs/2026/Unrated/CVEnew-2026-12-08-Hitachi-JP1-SAP-Kyma-API-Gateway.md\n\n## Where it appears in this vault\n- `X_Intel/x-intel-tracker.md` \u2014 2130212009736106193 | 2026-12-08 | @CVEnew | CVE-2026-120164 SAP Kyma API Gateway authz | -> Threat_Intel/CVEs/2026/Unrated/CVEnew-2026-12-08-Hitachi-JP1-SAP-Kyma-API-Gateway.md\n\n## References (verify here)\n- NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-120164\n- CVE.org: https://www.cve.org/CVERecord?id=CVE-2026-120164\n- MITRE: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-120164\n\n## Tags\n#cve #2026 #unrated #auto-stub",
    "sev": "",
    "year": "2026",
    "kev": false,
@@ -7061,6 +7117,14 @@
    "kev": false,
    "apts": []
   },
+  "CVE-2026-129974": {
+   "file": "Threat_Intel/CVEs/2026/Unrated/CVE-2026-129974.md",
+   "body": "# CVE-2026-129974\n\n> \u26a0\ufe0f **Auto-generated stub** \u2014 description below is from analyst knowledge and/or this vault's own context. **Verify against the authoritative sources linked at the bottom** before operational use.\n\n**Severity (assessed):** Unrated  \n**Year:** 2026\n\n## Summary\nAV26-1234 Apache Polaris <= 1.9.0** ([link](https://cyber.gc.ca/en/alerts-advisories/apache-security-advisory-av26-1234)): CVE-2026-129974, incorrect authorization in the table rename operation. No CVSS.\n\n## Where it appears in this vault\n- `Threat_Intel/Vendor-Advisory-Roundup-CCCS-AV26-1233-1235-2026-12-07.md` \u2014 AV26-1234 Apache Polaris <= 1.9.0** ([link](https://cyber.gc.ca/en/alerts-advisories/apache-security-advisory-av26-1234)): CVE-2026-129974, incorrect authorization in the table rename operation. No CVSS.\n- `Threat_Intel/Vendor-Advisory-Roundup-CCCS-AV26-1233-1235-2026-12-07.md` \u2014 advisory #cccs #redhat #apache-polaris #dell #CVE-2026-129974\n\n## References (verify here)\n- NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-129974\n- CVE.org: https://www.cve.org/CVERecord?id=CVE-2026-129974\n- MITRE: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-129974\n\n## Tags\n#cve #2026 #unrated #auto-stub",
+   "sev": "",
+   "year": "2026",
+   "kev": false,
+   "apts": []
+  },
   "CVE-2026-13340": {
    "file": "Threat_Intel/CVEs/2026/Unrated/CVE-2026-13340.md",
    "body": "# CVE-2026-13340\n\n\u2705 **Verification:** Verified \u2014 3 independent sources\n\n> \u26a0\ufe0f **Auto-generated stub** \u2014 description below is from analyst knowledge and/or this vault's own context. **Verify against the authoritative sources linked at the bottom** before operational use.\n\n**Severity (assessed):** Unrated  \n**Year:** 2026\n\n## Summary\nA3 - .svgz skips the sanitiser entirely. CVE-2026-13340, fixed in 2.5.17 (NOT novel - corrected 2026-09-28).\n\n## Where it appears in this vault\n- `BugBounty/leads/goatclub-third-party-plugin-advisory-matches-leads.md` \u2014 A3 - .svgz skips the sanitiser entirely. CVE-2026-13340, fixed in 2.5.17 (NOT novel - corrected 2026-09-28).\n- `BugBounty/leads/goatclub-third-party-plugin-advisory-matches-leads.md` \u2014 register as \"patched 2.5.15\". BOTH are wrong. The svgz bypass is CVE-2026-13340 and was fixed in **2.5.17**; 2.5.15\n\n## References (verify here)\n- NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-13340\n- CVE.org: https://www.cve.org/CVERecord?id=CVE-2026-13340\n- MITRE: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-13340\n\n## Tags\n#cve #2026 #unrated #auto-stub #verified",
@@ -7131,6 +7195,14 @@
    "sev": "",
    "year": "2026",
    "kev": false,
+   "apts": []
+  },
+  "CVE-2026-145693": {
+   "file": "Threat_Intel/CVEs/2026/Unrated/CVE-2026-145693-Microsoft-Exchange-Spoofing-Exploited-CISA-KEV-AV26-1236-2026-12.md",
+   "body": "# CVE-2026-145693: Microsoft Exchange Server spoofing, exploited, added to CISA KEV\n\n> Source: [Canadian Centre for Cyber Security](https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1236) \u2014 2026-12-07T19:12Z\n> Source: [X @TheCyberSecHub (relaying The Hacker News)](https://x.com/TheCyberSecHub/status/2130219211893121323) \u2014 2026-12-08T08:33Z\n\n**Type:** CVE | **Product:** Microsoft Exchange Server Subscription Edition RTM | **Severity:** Unrated (no CVSS in sources; THN headline calls it critical)\n\n## Summary\n- CCCS AV26-1236: Exchange Server SE RTM affected (as of 2026-12-06). Spoofing vulnerability CVE-2026-145693.\n- CISA added it to the Known Exploited Vulnerabilities catalog on 2026-12-07.\n- THN headline: exploited \"to target email accounts\". No technical detail captured.\n\n## Defender actions\n- Apply Microsoft's fix from the MSRC entry. Check KEV due date for federal deadlines.\n- Review mailbox audit logs and OWA sign-ins for anomalous access. Related exposure context: [[Exchange-22000-Servers-Unpatched-Auth-Bypass-Mailbox-Hijack-2026]].\n\n## Tags\n#cve #microsoft #exchange #spoofing #kev #exploited #CVE-2026-145693",
+   "sev": "",
+   "year": "2026",
+   "kev": true,
    "apts": []
   },
   "CVE-2026-14814": {
@@ -7360,6 +7432,22 @@
   "CVE-2026-21413": {
    "file": "Threat_Intel/CVEs/2026/Unrated/CVE-2026-21413.md",
    "body": "# CVE-2026-21413\n\n\u2705 **Verification:** Verified \u2014 3 independent sources\n\n> \u26a0\ufe0f **Auto-generated stub** \u2014 description below is from analyst knowledge and/or this vault's own context. **Verify against the authoritative sources linked at the bottom** before operational use.\n\n**Severity (assessed):** Unrated  \n**Year:** 2026\n\n## Summary\nNo local description captured yet. See references below.\n\n## Where it appears in this vault\n- _(referenced in vault; see search)_\n\n## References (verify here)\n- NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-21413\n- CVE.org: https://www.cve.org/CVERecord?id=CVE-2026-21413\n- MITRE: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-21413\n\n## Tags\n#cve #2026 #unrated #auto-stub #verified",
+   "sev": "",
+   "year": "2026",
+   "kev": false,
+   "apts": []
+  },
+  "CVE-2026-21606": {
+   "file": "Threat_Intel/CVEs/2026/Unrated/CVE-2026-21606-CVE-2026-21607-Atlassian-Data-Center-Exploitation-Attempts-AV26-1166-Update1-2026-12.md",
+   "body": "# CVE-2026-21606 / CVE-2026-21607: Atlassian Data Center and Server, exploitation attempts reported\n\n> Source: [Canadian Centre for Cyber Security AV26-1166 Update 1](https://cyber.gc.ca/en/alerts-advisories/atlassian-security-advisory-av26-1166) \u2014 2026-12-07T16:28Z\n\n**Type:** CVE | **Products:** Bamboo, Bitbucket, Confluence, Crowd, Fisheye/Crucible, Jira Software, Jira Service Management (Data Center and Server) | **Severity:** Unrated (no CVSS in source)\n\n## Summary\n- Original advisory 2026-11-17. Update 1 (2026-12-07): open-source reporting shows exploitation attempts against CVE-2026-21606 and CVE-2026-21607.\n- Affected versions are listed in the Atlassian bulletin referenced by CCCS.\n\n## Defender actions\n- Patch to the fixed versions from the November Atlassian bulletin. Prioritise internet-facing Confluence and Jira.\n- Related: [[CVE-2026-21589-Atlassian-Data-Center-File-Access]].\n\n## Tags\n#cve #atlassian #confluence #jira #bitbucket #exploitation-attempts #CVE-2026-21606 #CVE-2026-21607",
+   "sev": "",
+   "year": "2026",
+   "kev": false,
+   "apts": []
+  },
+  "CVE-2026-21607": {
+   "file": "Threat_Intel/CVEs/2026/Unrated/CVE-2026-21606-CVE-2026-21607-Atlassian-Data-Center-Exploitation-Attempts-AV26-1166-Update1-2026-12.md",
+   "body": "# CVE-2026-21606 / CVE-2026-21607: Atlassian Data Center and Server, exploitation attempts reported\n\n> Source: [Canadian Centre for Cyber Security AV26-1166 Update 1](https://cyber.gc.ca/en/alerts-advisories/atlassian-security-advisory-av26-1166) \u2014 2026-12-07T16:28Z\n\n**Type:** CVE | **Products:** Bamboo, Bitbucket, Confluence, Crowd, Fisheye/Crucible, Jira Software, Jira Service Management (Data Center and Server) | **Severity:** Unrated (no CVSS in source)\n\n## Summary\n- Original advisory 2026-11-17. Update 1 (2026-12-07): open-source reporting shows exploitation attempts against CVE-2026-21606 and CVE-2026-21607.\n- Affected versions are listed in the Atlassian bulletin referenced by CCCS.\n\n## Defender actions\n- Patch to the fixed versions from the November Atlassian bulletin. Prioritise internet-facing Confluence and Jira.\n- Related: [[CVE-2026-21589-Atlassian-Data-Center-File-Access]].\n\n## Tags\n#cve #atlassian #confluence #jira #bitbucket #exploitation-attempts #CVE-2026-21606 #CVE-2026-21607",
    "sev": "",
    "year": "2026",
    "kev": false,
@@ -8440,94 +8528,94 @@
  },
  "recent": [
   {
-   "title": "session-2026-12-03",
-   "file": "BugBounty/notes/session-2026-12-03.md",
-   "cat": "other",
-   "ts": "2026-12-03"
-  },
-  {
-   "title": "Perplexity-Autonomous-LLM-Agent-Attack-Cloud-AI-Credential-Harvesting-2026-12",
-   "file": "Guides/AI-BugBounty/Perplexity-Autonomous-LLM-Agent-Attack-Cloud-AI-Credential-Harvesting-2026-12.md",
-   "cat": "ai-bugbounty",
-   "ts": "2026-12-03"
-  },
-  {
-   "title": "FBI-Warning-Scammers-Impersonating-European-Venture-Capitalists-US-Startups-2026-12",
-   "file": "Guides/phishing/FBI-Warning-Scammers-Impersonating-European-Venture-Capitalists-US-Startups-2026-12.md",
+   "title": "Detection-Digest-2026-12-08",
+   "file": "Guides/Detections/Detection-Digest-2026-12-08.md",
    "cat": "technique",
-   "ts": "2026-12-03"
+   "ts": "2026-12-08"
   },
   {
-   "title": "HyperText-Mischief-Language-Attacking-15-HTML-Sanitizers-DOM-Clobbering-Entity-Overflow-PortSwigger-2026-12",
-   "file": "Guides/WebSec/HyperText-Mischief-Language-Attacking-15-HTML-Sanitizers-DOM-Clobbering-Entity-Overflow-PortSwigger-2026-12.md",
+   "title": "Google-Formbox-Django-SSTI-Python-Eval-RCE-75K-Bounty-2026-12",
+   "file": "Guides/WebSec/Google-Formbox-Django-SSTI-Python-Eval-RCE-75K-Bounty-2026-12.md",
    "cat": "technique",
-   "ts": "2026-12-03"
+   "ts": "2026-12-08"
   },
   {
-   "title": "CISA-Alert-Agentic-Offensive-Frameworks-ARTEX-Cairn-PentAGI-HexStrike-CyberStrikeAI-2026-11",
-   "file": "Threat_Intel/CISA-Alert-Agentic-Offensive-Frameworks-ARTEX-Cairn-PentAGI-HexStrike-CyberStrikeAI-2026-11.md",
+   "title": "Repo-Health-2026-12-08",
+   "file": "Reports/RepoHealth/Repo-Health-2026-12-08.md",
    "cat": "other",
-   "ts": "2026-12-03"
+   "ts": "2026-12-08"
   },
   {
    "title": "NSA-Post-Quantum-Migration-Urgency-AI-Firms-Undisclosed-Cryptography-Discoveries-2026-12",
    "file": "Threat_Intel/NSA-Post-Quantum-Migration-Urgency-AI-Firms-Undisclosed-Cryptography-Discoveries-2026-12.md",
    "cat": "other",
-   "ts": "2026-12-03"
+   "ts": "2026-12-08"
   },
   {
-   "title": "Vendor-Advisory-Roundup-CCCS-AV26-1214-1223-2026-12-02",
-   "file": "Threat_Intel/Vendor-Advisory-Roundup-CCCS-AV26-1214-1223-2026-12-02.md",
+   "title": "Vendor-Advisory-Roundup-CCCS-AV26-1233-1235-2026-12-07",
+   "file": "Threat_Intel/Vendor-Advisory-Roundup-CCCS-AV26-1233-1235-2026-12-07.md",
    "cat": "other",
-   "ts": "2026-12-03"
+   "ts": "2026-12-08"
   },
   {
-   "title": "Storm-3358-ARTEX-Financial-Sector-WISP-vshell-AdaptixC2-2026-11",
-   "file": "Threat_Intel/APT_Groups/Storm-3358-ARTEX-Financial-Sector-WISP-vshell-AdaptixC2-2026-11.md",
-   "cat": "malware",
-   "ts": "2026-12-03"
-  },
-  {
-   "title": "TGR-STA-1128-Bauxite-Cyber-Av3ngers-US-UK-Water-Energy-ICS-Campaign-Unit42-2026-12",
-   "file": "Threat_Intel/APT_Groups/TGR-STA-1128-Bauxite-Cyber-Av3ngers-US-UK-Water-Energy-ICS-Campaign-Unit42-2026-12.md",
-   "cat": "malware",
-   "ts": "2026-12-03"
-  },
-  {
-   "title": "Accenture-Foxconn-Breaches-Confirmed-After-Ransomware-Claims-2026-12",
-   "file": "Threat_Intel/Breaches/Accenture-Foxconn-Breaches-Confirmed-After-Ransomware-Claims-2026-12.md",
+   "title": "Breach-And-Incident-Disclosures-Roundup-2026-12-07-08",
+   "file": "Threat_Intel/Breaches/Breach-And-Incident-Disclosures-Roundup-2026-12-07-08.md",
    "cat": "breach",
-   "ts": "2026-12-03"
+   "ts": "2026-12-08"
   },
   {
-   "title": "BRED-Banque-Populaire-Cyberattack-Customer-Identity-IBAN-2026-12",
-   "file": "Threat_Intel/Breaches/BRED-Banque-Populaire-Cyberattack-Customer-Identity-IBAN-2026-12.md",
+   "title": "LG-Energy-Solution-Cyberattack-Global-Factory-Shutdown-LG-CNS-VDI-2026-12",
+   "file": "Threat_Intel/Breaches/LG-Energy-Solution-Cyberattack-Global-Factory-Shutdown-LG-CNS-VDI-2026-12.md",
    "cat": "breach",
-   "ts": "2026-12-03"
+   "ts": "2026-12-08"
   },
   {
-   "title": "College-Board-Breach-CSS-Profile-Accounts-ARTEX-Suspected-2026-11",
-   "file": "Threat_Intel/Breaches/College-Board-Breach-CSS-Profile-Accounts-ARTEX-Suspected-2026-11.md",
+   "title": "Liberty-Mutual-Claims-Photo-Vendor-Breach-Redwire-Extortion-Emails-2026-12",
+   "file": "Threat_Intel/Breaches/Liberty-Mutual-Claims-Photo-Vendor-Breach-Redwire-Extortion-Emails-2026-12.md",
    "cat": "breach",
-   "ts": "2026-12-03"
+   "ts": "2026-12-08"
   },
   {
-   "title": "Com-Network-Region-Sud-Student-Tablet-Provider-488K-Records-Forum-Sale-2026-12",
-   "file": "Threat_Intel/Breaches/Com-Network-Region-Sud-Student-Tablet-Provider-488K-Records-Forum-Sale-2026-12.md",
+   "title": "UNHCR-iRHIS-Breach-660K-Refugees-140K-Health-Records-11-Countries-2026-12",
+   "file": "Threat_Intel/Breaches/UNHCR-iRHIS-Breach-660K-Refugees-140K-Health-Records-11-Countries-2026-12.md",
    "cat": "breach",
-   "ts": "2026-12-03"
+   "ts": "2026-12-08"
   },
   {
-   "title": "Forum-Claims-2026-12-03-Sagawa-Express-Draugiem-TransUnion-N0n-Saia-Emperador",
-   "file": "Threat_Intel/Breaches/Forum-Claims-2026-12-03-Sagawa-Express-Draugiem-TransUnion-N0n-Saia-Emperador.md",
+   "title": "US-Banks-Tracking-Pixels-Hashed-SSN-Account-Numbers-To-X-Reddit-Acoustic-Melurna-2026-12",
+   "file": "Threat_Intel/Breaches/US-Banks-Tracking-Pixels-Hashed-SSN-Account-Numbers-To-X-Reddit-Acoustic-Melurna-2026-12.md",
    "cat": "breach",
-   "ts": "2026-12-03"
+   "ts": "2026-12-08"
   },
   {
-   "title": "Identity-Verification-Vendor-153M-Drivers-Licence-Scans-Dark-Web-2026",
-   "file": "Threat_Intel/Breaches/Identity-Verification-Vendor-153M-Drivers-Licence-Scans-Dark-Web-2026.md",
+   "title": "Woolworths-Second-Cyber-Incident-Online-Shopping-Everyday-Rewards-Shutdown-KrimCo-Sale-2026-12",
+   "file": "Threat_Intel/Breaches/Woolworths-Second-Cyber-Incident-Online-Shopping-Everyday-Rewards-Shutdown-KrimCo-Sale-2026-12.md",
    "cat": "breach",
-   "ts": "2026-12-03"
+   "ts": "2026-12-08"
+  },
+  {
+   "title": "CVE-2026-125690-TeamViewer-Unauthenticated-RCE-Chain-CVSS-10-TV-2026-1017-2026-12",
+   "file": "Threat_Intel/CVEs/2026/Critical/CVE-2026-125690-TeamViewer-Unauthenticated-RCE-Chain-CVSS-10-TV-2026-1017-2026-12.md",
+   "cat": "cve",
+   "ts": "2026-12-08"
+  },
+  {
+   "title": "PHP2Shell-CVE-2026-109618-109619-PHP-Core-Unauth-RCE-Exploited-2026-10",
+   "file": "Threat_Intel/CVEs/2026/Critical/PHP2Shell-CVE-2026-109618-109619-PHP-Core-Unauth-RCE-Exploited-2026-10.md",
+   "cat": "cve",
+   "ts": "2026-12-08"
+  },
+  {
+   "title": "CVE-2026-115666",
+   "file": "Threat_Intel/CVEs/2026/Low/CVE-2026-115666.md",
+   "cat": "cve",
+   "ts": "2026-12-08"
+  },
+  {
+   "title": "CVE-2026-107482",
+   "file": "Threat_Intel/CVEs/2026/Unrated/CVE-2026-107482.md",
+   "cat": "cve",
+   "ts": "2026-12-08"
   }
  ],
  "kev_referenced": [
@@ -8645,6 +8733,7 @@
   "CVE-2026-132165",
   "CVE-2026-134624",
   "CVE-2026-136716",
+  "CVE-2026-145693",
   "CVE-2026-15409",
   "CVE-2026-15410",
   "CVE-2026-16232",
@@ -9859,6 +9948,13 @@
    "intel_items": 2812,
    "cves": 1003,
    "breaches": 278,
+   "malware": 234
+  },
+  {
+   "date": "2026-12-08",
+   "intel_items": 2865,
+   "cves": 1014,
+   "breaches": 284,
    "malware": 234
   }
  ]
