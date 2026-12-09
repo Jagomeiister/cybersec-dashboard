@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-08 20:45",
- "today": "2026-12-08",
+ "generated": "2026-12-09 20:45",
+ "today": "2026-12-09",
  "vault": "CyberSec Vault",
  "snapshot": {
   "apt_groups": 21,
@@ -29,15 +29,15 @@
    "by_src": {}
   },
   "month": {
-   "total": 354,
+   "total": 332,
    "by_cat": {
-    "malware": 36,
-    "cve": 108,
-    "breach": 118,
-    "technique": 6,
-    "ai-bugbounty": 13,
-    "tool": 3,
+    "cve": 101,
+    "breach": 109,
     "supplychain": 7,
+    "ai-bugbounty": 11,
+    "tool": 2,
+    "malware": 34,
+    "technique": 5,
     "misc": 33,
     "other": 30
    },
@@ -9952,6 +9952,13 @@
   },
   {
    "date": "2026-12-08",
+   "intel_items": 2865,
+   "cves": 1014,
+   "breaches": 284,
+   "malware": 234
+  },
+  {
+   "date": "2026-12-09",
    "intel_items": 2865,
    "cves": 1014,
    "breaches": 284,
