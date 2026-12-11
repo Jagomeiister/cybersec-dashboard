@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-10 20:45",
- "today": "2026-12-10",
+ "generated": "2026-12-11 20:45",
+ "today": "2026-12-11",
  "vault": "CyberSec Vault",
  "snapshot": {
   "apt_groups": 21,
@@ -12,33 +12,32 @@
   "commands": 14,
   "guides": 385,
   "intel_items": 2865,
-  "kev": 222
+  "kev": 223
  },
  "windows": {
   "week": {
-   "total": 90,
+   "total": 53,
    "by_cat": {
-    "breach": 29,
-    "cve": 25,
-    "other": 18,
-    "malware": 3,
-    "misc": 12,
     "supplychain": 2,
-    "technique": 1
+    "breach": 22,
+    "cve": 11,
+    "technique": 1,
+    "other": 8,
+    "misc": 9
    },
    "by_src": {}
   },
   "month": {
-   "total": 317,
+   "total": 289,
    "by_cat": {
-    "cve": 92,
-    "breach": 106,
-    "supplychain": 6,
-    "ai-bugbounty": 9,
-    "tool": 2,
-    "malware": 34,
+    "cve": 79,
+    "malware": 33,
+    "supplychain": 5,
+    "breach": 96,
+    "ai-bugbounty": 7,
     "technique": 5,
     "misc": 33,
+    "tool": 1,
     "other": 30
    },
    "by_src": {}
@@ -3645,7 +3644,7 @@
    "body": "# CVE-2026-136858: JetBrains TeamCity On-Premises, Unauthenticated Build Agent Takeover\n\n> Source: [The Hacker News](https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html) \u2014 Thu, 03 Dec 2026 12:14:42 +0530\n> Source: [X @TheHackersNews](https://x.com/TheHackersNews/status/2128380126123762067) \u2014 2026-12-03T06:45Z\n\n**Type:** CVE | **Product:** JetBrains TeamCity (on-premises) | **Severity:** Critical (CVSS 9.1)\n\n## Summary\n- JetBrains disclosed on 2026-12-02 a flaw that lets an unauthenticated attacker bypass authentication and take over authorized build agents.\n- Impact per THN on X: steal build secrets and tamper with software artifacts.\n- All unpatched on-premises versions are affected (THN on X). Fixed version numbers are not in the excerpt.\n- No exploitation status given (\"if exploited\").\n\n## Why it matters\n- Build agents hold signing keys, cloud credentials and repo tokens. Agent takeover is a supply-chain entry point.\n- TeamCity has an exploitation history: [[CVE-2026-63077-JetBrains-TeamCity-Auth-Bypass-Agent-Protocol-RCE-Ransomware-KEV-2026]], [[JetBrains-Cadence-TeamCity-Breach-AWS-Credential-Theft-2026]].\n\n## Mitigation\n- Patch to the fixed release from the JetBrains advisory. Do not expose TeamCity servers or agent ports to the internet. Rotate secrets reachable from agents if exposure is suspected.\n\n## Tags\n#cve #jetbrains #teamcity #auth-bypass #ci-cd #supply-chain #critical #CVE-2026-136858",
    "sev": "Critical",
    "year": "2026",
-   "kev": false,
+   "kev": true,
    "apts": []
   },
   "CVE-2026-137285": {
@@ -8733,6 +8732,7 @@
   "CVE-2026-132165",
   "CVE-2026-134624",
   "CVE-2026-136716",
+  "CVE-2026-136858",
   "CVE-2026-145693",
   "CVE-2026-15409",
   "CVE-2026-15410",
@@ -9966,6 +9966,13 @@
   },
   {
    "date": "2026-12-10",
+   "intel_items": 2865,
+   "cves": 1014,
+   "breaches": 284,
+   "malware": 234
+  },
+  {
+   "date": "2026-12-11",
    "intel_items": 2865,
    "cves": 1014,
    "breaches": 284,
