@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-11 20:45",
- "today": "2026-12-11",
+ "generated": "2026-12-12 20:45",
+ "today": "2026-12-12",
  "vault": "CyberSec Vault",
  "snapshot": {
   "apt_groups": 21,
-  "cves": 1014,
+  "cves": 1016,
   "breaches": 284,
   "malware": 234,
   "supplychain": 93,
@@ -12,7 +12,7 @@
   "commands": 14,
   "guides": 385,
   "intel_items": 2865,
-  "kev": 223
+  "kev": 225
  },
  "windows": {
   "week": {
@@ -28,14 +28,14 @@
    "by_src": {}
   },
   "month": {
-   "total": 289,
+   "total": 265,
    "by_cat": {
-    "cve": 79,
-    "malware": 33,
+    "cve": 70,
+    "malware": 27,
     "supplychain": 5,
-    "breach": 96,
-    "ai-bugbounty": 7,
-    "technique": 5,
+    "breach": 89,
+    "ai-bugbounty": 6,
+    "technique": 4,
     "misc": 33,
     "tool": 1,
     "other": 30
@@ -1858,7 +1858,7 @@
  },
  "cve_sev": {
   "Critical": 358,
-  "High": 249,
+  "High": 251,
   "Low": 42,
   "Medium": 27
  },
@@ -1873,9 +1873,9 @@
   "2020": 6,
   "2021": 19,
   "2022": 16,
-  "2023": 22,
+  "2023": 23,
   "2024": 20,
-  "2025": 44,
+  "2025": 45,
   "2026": 862
  },
  "cve_month": {
@@ -2581,6 +2581,14 @@
    "kev": true,
    "apts": []
   },
+  "CVE-2023-34362": {
+   "file": "Threat_Intel/CVEs/2023/High/CVE-2023-34362.md",
+   "body": "# CVE-2023-34362\n\n> \u26a0\ufe0f **Auto-generated stub** \u2014 description below is from analyst knowledge and/or this vault's own context. **Verify against the authoritative sources linked at the bottom** before operational use.\n\n**Severity (assessed):** High  \n**Year:** 2023  \n**Vendor:** Progress  \n**Product:** MOVEit Transfer  \n**CISA KEV:** added 2023-06-02 \u00b7 due 2023-06-23\n\n## Summary\n[MOVEit CVE-2023-34362 File Activity](https://github.com/SigmaHQ/sigma/blob/master/rules-emerging-threats/2023/Exploits/CVE-2023-34362-MOVEit-Transfer-Exploit/file_event_win_exploit_cve_2023_34362_moveit_transfer.yml): stray trailing space removed from a value, so it can now match (PR #6727).\n\n## Where it appears in this vault\n- `Reports/Sigma/Sigma-Watch-2026-12-12.md` \u2014 [MOVEit CVE-2023-34362 File Activity](https://github.com/SigmaHQ/sigma/blob/master/rules-emerging-threats/2023/Exploits/CVE-2023-34362-MOVEit-Transfer-Exploit/file_event_win_exploit_cve_2023_34362_moveit_transfer.yml): stray trailing space removed from a value, so it can now match (PR #6727).\n\n## References (verify here)\n- NVD: https://nvd.nist.gov/vuln/detail/CVE-2023-34362\n- CVE.org: https://www.cve.org/CVERecord?id=CVE-2023-34362\n- MITRE: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-34362\n\n## Tags\n#cve #2023 #high #auto-stub #kev",
+   "sev": "High",
+   "year": "2023",
+   "kev": true,
+   "apts": []
+  },
   "CVE-2023-38831": {
    "file": "Threat_Intel/CVEs/2023/High/CVE-2023-38831.md",
    "body": "# CVE-2023-38831\n\n\u2705 **Verification:** Verified \u2014 3 independent sources\n\n> \u26a0\ufe0f **Auto-generated stub** \u2014 description below is from analyst knowledge and/or this vault's own context. **Verify against the authoritative sources linked at the bottom** before operational use.\n\n**Severity (assessed):** High  \n**Year:** 2023\n\n## Summary\nWinRAR archive spoofing enabling code execution; abused by multiple state actors.\n\n## Where it appears in this vault\n- `Threat_Intel/APT_Groups/APT29/APT29-Profile.md` \u2014 2023** \u2014 WinRAR zero-day (CVE-2023-38831): diplomatic spear-phishing on European embassies with \"BMW for sale\" lures.\n- `Threat_Intel/APT_Groups/APT29/APT29-Profile.md` \u2014 Patch internet-facing software promptly (TeamCity CVE-2023-42793, WinRAR CVE-2023-38831).\n\n## References (verify here)\n- NVD: https://nvd.nist.gov/vuln/detail/CVE-2023-38831\n- CVE.org: https://www.cve.org/CVERecord?id=CVE-2023-38831\n- MITRE: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-38831\n\n## Tags\n#cve #2023 #high #auto-stub #verified",
@@ -2891,6 +2899,14 @@
    "sev": "Critical",
    "year": "2025",
    "kev": false,
+   "apts": []
+  },
+  "CVE-2025-10035": {
+   "file": "Threat_Intel/CVEs/2025/High/CVE-2025-10035.md",
+   "body": "# CVE-2025-10035\n\n> \u26a0\ufe0f **Auto-generated stub** \u2014 description below is from analyst knowledge and/or this vault's own context. **Verify against the authoritative sources linked at the bottom** before operational use.\n\n**Severity (assessed):** High  \n**Year:** 2025  \n**Vendor:** Fortra  \n**Product:** GoAnywhere MFT  \n**CISA KEV:** added 2025-09-29 \u00b7 due 2025-10-20\n\n## Summary\nCase-insensitive regex fix (PR #6708), louder:** `CommandLine|re` \u2192 `re|i` in [Suspicious Network Command](https://github.com/SigmaHQ/sigma/blob/master/rules/windows/process_creation/proc_creation_win_susp_network_command.yml), [Data Exfiltration Via CommandLine Tools](https://github.com/SigmaHQ/sigma/blob/master/rules/windows/process_creation/proc_creation_win_susp_data_exfiltration_via_cli.yml), [Suspicious SYSTEM User Process Creation](https://github.com/SigmaHQ/sigma/blob/master/rules/windows/process_creation/proc_creation_win_susp_system_user_anomaly.yml), plus 7 emerging-threat rules (Turla ComRAT, Dtrack, Snatch, Devil Bait, 2x Mint Sandstorm, GoAnywhere CVE-2025-10035). Splunk/Elastic backends honour regex case, so these were missing mixed-case command lines.\n\n## Where it appears in this vault\n- `Reports/Sigma/Sigma-Watch-2026-12-12.md` \u2014 Case-insensitive regex fix (PR #6708), louder:** `CommandLine|re` \u2192 `re|i` in [Suspicious Network Command](https://github.com/SigmaHQ/sigma/blob/master/rules/windows/process_creation/proc_creation_win_susp_network_command.yml), [Data Exfiltration Via CommandLine Tools](https://github.com/SigmaHQ/sigma/blob/master/rules/windows/process_creation/proc_creation_win_susp_data_exfiltration_via_cli.yml), [Suspicious SYSTEM User Process Creation](https://github.com/SigmaHQ/sigma/blob/master/rules/windows/process_creation/proc_creation_win_susp_system_user_anomaly.yml), plus 7 emerging-threat rules (Turla ComRAT, Dtrack, Snatch, Devil Bait, 2x Mint Sandstorm, GoAnywhere CVE-2025-10035). Splunk/Elastic backends honour regex case, so these were missing mixed-case command lines.\n\n## References (verify here)\n- NVD: https://nvd.nist.gov/vuln/detail/CVE-2025-10035\n- CVE.org: https://www.cve.org/CVERecord?id=CVE-2025-10035\n- MITRE: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-10035\n\n## Tags\n#cve #2025 #high #auto-stub #kev",
+   "sev": "High",
+   "year": "2025",
+   "kev": true,
    "apts": []
   },
   "CVE-2025-20701": {
@@ -8527,6 +8543,24 @@
  },
  "recent": [
   {
+   "title": "Sigma-Watch-2026-12-12",
+   "file": "Reports/Sigma/Sigma-Watch-2026-12-12.md",
+   "cat": "other",
+   "ts": "2026-12-12"
+  },
+  {
+   "title": "CVE-2023-34362",
+   "file": "Threat_Intel/CVEs/2023/High/CVE-2023-34362.md",
+   "cat": "cve",
+   "ts": "2026-12-12"
+  },
+  {
+   "title": "CVE-2025-10035",
+   "file": "Threat_Intel/CVEs/2025/High/CVE-2025-10035.md",
+   "cat": "cve",
+   "ts": "2026-12-12"
+  },
+  {
    "title": "Detection-Digest-2026-12-08",
    "file": "Guides/Detections/Detection-Digest-2026-12-08.md",
    "cat": "technique",
@@ -8597,24 +8631,6 @@
    "file": "Threat_Intel/CVEs/2026/Critical/CVE-2026-125690-TeamViewer-Unauthenticated-RCE-Chain-CVSS-10-TV-2026-1017-2026-12.md",
    "cat": "cve",
    "ts": "2026-12-08"
-  },
-  {
-   "title": "PHP2Shell-CVE-2026-109618-109619-PHP-Core-Unauth-RCE-Exploited-2026-10",
-   "file": "Threat_Intel/CVEs/2026/Critical/PHP2Shell-CVE-2026-109618-109619-PHP-Core-Unauth-RCE-Exploited-2026-10.md",
-   "cat": "cve",
-   "ts": "2026-12-08"
-  },
-  {
-   "title": "CVE-2026-115666",
-   "file": "Threat_Intel/CVEs/2026/Low/CVE-2026-115666.md",
-   "cat": "cve",
-   "ts": "2026-12-08"
-  },
-  {
-   "title": "CVE-2026-107482",
-   "file": "Threat_Intel/CVEs/2026/Unrated/CVE-2026-107482.md",
-   "cat": "cve",
-   "ts": "2026-12-08"
   }
  ],
  "kev_referenced": [
@@ -8668,6 +8684,7 @@
   "CVE-2023-27350",
   "CVE-2023-27532",
   "CVE-2023-2868",
+  "CVE-2023-34362",
   "CVE-2023-38831",
   "CVE-2023-42793",
   "CVE-2023-49105",
@@ -8680,6 +8697,7 @@
   "CVE-2024-40766",
   "CVE-2024-47575",
   "CVE-2024-55591",
+  "CVE-2025-10035",
   "CVE-2025-14174",
   "CVE-2025-14733",
   "CVE-2025-22224",
@@ -9975,6 +9993,13 @@
    "date": "2026-12-11",
    "intel_items": 2865,
    "cves": 1014,
+   "breaches": 284,
+   "malware": 234
+  },
+  {
+   "date": "2026-12-12",
+   "intel_items": 2865,
+   "cves": 1016,
    "breaches": 284,
    "malware": 234
   }
